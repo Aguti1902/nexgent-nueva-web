@@ -25,9 +25,17 @@
 
 ## Artículos
 
-- [Caso: 243 llamadas atendidas por IA en 21 días](https://www.nexgent.io/blog/caso-llamadas-ia-243-llamadas-21-dias)
-- [Caso: el 71 % confirma su cita por WhatsApp](https://www.nexgent.io/blog/caso-recordatorios-whatsapp-71-confirmadas)
+- [Ingresos recurrentes para la central de una franquicia: más allá del royalty](https://www.nexgent.io/blog/ingresos-recurrentes-central-franquicia): servicios comunes por sede que dejan un ingreso recurrente a la central y cómo ponerles precio.
+- [Llamadas perdidas en una red de franquicias: cómo medirlas y recuperarlas](https://www.nexgent.io/blog/llamadas-perdidas-red-de-franquicias)
+- [WhatsApp para franquicias: ¿un número por sede o uno central?](https://www.nexgent.io/blog/whatsapp-para-franquicias-numero-por-sede)
+- [Atención al cliente en una red de franquicias: ¿responde la central o la sede?](https://www.nexgent.io/blog/atencion-al-cliente-red-de-franquicias)
+- [Cuánto cuesta un bot de WhatsApp para empresas (y qué incluye el precio)](https://www.nexgent.io/blog/cuanto-cuesta-bot-whatsapp-empresas)
 - [Recepcionista virtual con IA en una red de franquicias: qué exigirle](https://www.nexgent.io/blog/recepcionista-virtual-ia-franquicias)
 - [Cómo es un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/piloto-ia-red-de-franquicias): qué prepara la red, qué se revisa cada semana y cómo estimar el impacto.
 - [El cliente que escribe a las 23:47 y nadie le contesta](https://www.nexgent.io/blog/cliente-escribe-fuera-de-horario)
 - [API oficial de WhatsApp Business: qué es y por qué importa](https://www.nexgent.io/blog/api-oficial-whatsapp-business)
+- [Soluciones de IA a medida para franquicias: así se diseñó una](https://www.nexgent.io/blog/soluciones-ia-a-medida-franquicias-caso-real)
+- [Automatización de citas con IA: un caso real](https://www.nexgent.io/blog/automatizacion-de-citas-con-ia-caso-real)
+- [Caso de éxito: Nexi en una red de centros de uñas](https://www.nexgent.io/blog/caso-hello-nails-ia-red-de-franquicias)
+- [Caso de éxito: llamadas atendidas por voz IA en un centro](https://www.nexgent.io/blog/caso-llamadas-ia-243-llamadas-21-dias)
+- [Caso de éxito: recordatorios de citas por WhatsApp en un centro](https://www.nexgent.io/blog/caso-recordatorios-whatsapp-71-confirmadas)
