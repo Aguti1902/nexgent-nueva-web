@@ -3,6 +3,11 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/clientes/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/reunion-consultores",
       "destination": "https://calendly.com/nexgent-demo/30min",
       "permanent": false
