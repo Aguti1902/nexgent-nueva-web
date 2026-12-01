@@ -28,6 +28,7 @@
 
 ## Artículos
 
+- [¿Quién paga la IA en una franquicia? Monedero y consumo por sede](https://www.nexgent.io/blog/quien-paga-la-ia-en-una-franquicia): cómo repartir el coste de la IA entre central y franquiciados con pack por sede, monedero prepago y panel de consumo.
 - [Ingresos recurrentes para la central de una franquicia: más allá del royalty](https://www.nexgent.io/blog/ingresos-recurrentes-central-franquicia): servicios comunes por sede que dejan un ingreso recurrente a la central y cómo ponerles precio.
 - [Llamadas perdidas en una red de franquicias: cómo medirlas y recuperarlas](https://www.nexgent.io/blog/llamadas-perdidas-red-de-franquicias)
 - [WhatsApp para franquicias: ¿un número por sede o uno central?](https://www.nexgent.io/blog/whatsapp-para-franquicias-numero-por-sede)
