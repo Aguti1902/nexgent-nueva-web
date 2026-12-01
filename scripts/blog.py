@@ -35,6 +35,11 @@ Páginas sueltas (herramientas, p. ej. la calculadora): content/paginas/<slug>.h
  "updated": "AAAA-MM-DD", "type": "WebApplication|WebPage", "draft": false}
 Se publican en /<slug> con la cabecera y el pie del blog; el cuerpo es HTML completo de <main> (puede llevar <script>).
 Entran en el sitemap y generan WebPage/WebApplication + BreadcrumbList (+ FAQPage si hay <details class="bxq">).
+
+Páginas legales de la plataforma Nexi (las que revisa Meta): content/legales/<slug>.html con el bloque <!--meta-->:
+  title, description, h1, h1_en, nav, nav_en, date, updated
+y el texto en español, la marca <!--en--> y el texto en inglés. Se publican en /plataforma/<slug> con el inglés
+en el ancla #english. Los datos comunes (correo, plazo de borrado, alojamiento) están en LEGAL, más abajo.
 """
 import html, json, re, sys, datetime, hashlib, subprocess
 from pathlib import Path
@@ -100,6 +105,48 @@ def load_paginas():
 
 
 PAGINAS = load_paginas()
+
+# Datos comunes de las páginas legales de la plataforma. Se sustituyen en content/legales/*.html:
+# {EMAIL}, {PLAZO_ES}, {PLAZO_EN}, {ALOJAMIENTO_ES}, {ALOJAMIENTO_EN}.
+LEGAL = {
+    "EMAIL": '<a href="mailto:info@nexgent.io">info@nexgent.io</a>',
+    "PLAZO_ES": "30 días",
+    "PLAZO_EN": "30 days",
+    # Cuando se confirme el proveedor: "<b>Nombre (país):</b> alojamiento de los servidores y de la base de datos."
+    "ALOJAMIENTO_ES": "<b>Proveedor de infraestructura en la nube:</b> alojamiento de los servidores y de la base de datos.",
+    "ALOJAMIENTO_EN": "<b>Cloud infrastructure provider:</b> hosting of servers and database.",
+}
+GSRC = ROOT / "content" / "legales"
+LEGAL_ORDER = ["privacidad", "terminos", "eliminacion-datos"]
+MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def load_legales():
+    out = []
+    for f in sorted(GSRC.glob("*.html"), key=lambda f: LEGAL_ORDER.index(f.stem) if f.stem in LEGAL_ORDER else 99) if GSRC.exists() else []:
+        raw = f.read_text(encoding="utf-8")
+        m = re.match(r"\s*<!--meta\s*(\{.*?\})\s*-->\s*(.*)\Z", raw, re.S)
+        if not m:
+            sys.exit(f"legales/{f.name}: falta el bloque <!--meta {{...}} -->")
+        meta = json.loads(m.group(1))
+        for k in ("title", "description", "h1", "h1_en", "nav", "nav_en", "date", "updated"):
+            if not meta.get(k):
+                sys.exit(f"legales/{f.name}: falta '{k}'")
+        if "<!--en-->" not in m.group(2):
+            sys.exit(f"legales/{f.name}: falta la marca <!--en--> entre el texto en español y el inglés")
+        es, en = m.group(2).split("<!--en-->", 1)
+        for k, v in LEGAL.items():
+            es, en = es.replace("{" + k + "}", v), en.replace("{" + k + "}", v)
+        for lang, t in (("español", es), ("inglés", en)):
+            bad = re.search(r"\{[A-ZÑ_]+\}|\[PENDIENTE|lorem ipsum|[Pp]lantilla pendiente", t)
+            if bad:
+                sys.exit(f"legales/{f.name}: queda un dato sin rellenar en el texto en {lang}: {bad.group(0)}")
+        meta["slug"], meta["es"], meta["en"] = f.stem, es.strip(), en.strip()
+        out.append(meta)
+    return out
+
+
+LEGALES = load_legales()
 
 
 def git_date(path):
@@ -193,7 +240,7 @@ FOOT = """<footer class="footer">
       <div><p class="footer__h">Blog</p>__CATLINKS__</div>
       __LANDFOOT__
       <div><p class="footer__h">Contacto</p><a href="/#contacto">Solicitar diagnóstico</a><a href="https://wa.me/34684486647">WhatsApp</a><a href="https://www.linkedin.com/company/nexgentai">LinkedIn</a><a href="https://www.instagram.com/nexgentai">Instagram</a></div>
-      <div><p class="footer__h">Legal</p><a href="/legal#aviso-legal">Aviso legal</a><a href="/legal#privacidad">Privacidad</a><a href="/legal#cookies">Cookies</a></div>
+      <div><p class="footer__h">Legal</p><a href="/legal#aviso-legal">Aviso legal</a><a href="/legal#privacidad">Privacidad</a><a href="/legal#cookies">Cookies</a>__LEGALFOOT__</div>
     </div>
     <div class="footer__bottom"><p>© 2026 NEXGENT AI SYSTEMS, S.L. · NIF B22534564 · Calle Julio Verne 12, 18210 Peligros (Granada)</p><p>Hecho en Granada</p></div>
   </div>
@@ -211,6 +258,10 @@ def cover_html(p, eager=False):
         return (f'<div class="post__img has-img"><img src="{esc(p["image"])}" alt="{esc(p.get("imageAlt") or p["title"])}" '
                 f'width="1600" height="900" {load} decoding="async"></div>')
     return f'<div class="post__img {esc(p["cover"])}"></div>'
+
+
+def legalfoot():
+    return "".join(f'<a href="/plataforma/{g["slug"]}">{esc(g["nav"])}</a>' for g in LEGALES)
 
 
 def landfoot():
@@ -276,7 +327,7 @@ def page(title, description, canonical, body, jsonld=None, og_type="website", im
 <main id="main" class="{main_cls}">
 {body}
 </main>
-{FOOT.replace("__CATLINKS__", catlinks).replace("__LANDFOOT__", landfoot()).replace("__V__", V)}
+{FOOT.replace("__CATLINKS__", catlinks).replace("__LANDFOOT__", landfoot()).replace("__LEGALFOOT__", legalfoot()).replace("__V__", V)}
 </body>
 </html>
 """
@@ -638,6 +689,60 @@ def build():
                 {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in faqs]})
         (ROOT / f"{pg['slug']}.html").write_text(page(pg["title"], pg["description"], f"/{pg['slug']}", pg["body"], lds), encoding="utf-8")
 
+    # Páginas legales de la plataforma: /plataforma/<slug> (español y, debajo, inglés en #english)
+    (ROOT / "plataforma").mkdir(exist_ok=True)
+    for g in LEGALES:
+        path = f"/plataforma/{g['slug']}"
+        d = datetime.date.fromisoformat(g["updated"])
+        def tabs(en):
+            out = []
+            for o in LEGALES:
+                cur = ' aria-current="page"' if o["slug"] == g["slug"] else ""
+                out.append('<a href="/plataforma/%s%s"%s>%s</a>' % (o["slug"], "#english" if en else "", cur, esc(o["nav_en"] if en else o["nav"])))
+            return "".join(out)
+        body = f"""<div class="container lgl">
+<p class="kicker kicker--dark">Plataforma Nexi · Legal</p>
+<h1>{esc(g["h1"])}</h1>
+<div class="lgl__meta"><p>Última actualización: <time datetime="{g["updated"]}">{d.day} de {MESES[d.month - 1]} de {d.year}</time></p><a class="lgl__lang" href="#english" hreflang="en" lang="en">English version</a></div>
+<nav class="lgl__tabs" aria-label="Documentos legales de la plataforma">{tabs(False)}</nav>
+<div class="prose" id="espanol">
+{g["es"]}
+</div>
+<section class="lgl__en" id="english" lang="en">
+<p class="kicker kicker--dark">English version</p>
+<h2 class="lgl__h">{esc(g["h1_en"])}</h2>
+<div class="lgl__meta"><p>Last updated: <time datetime="{g["updated"]}">{d.day} {MONTHS_EN[d.month - 1]} {d.year}</time></p><a class="lgl__lang" href="#espanol" hreflang="es" lang="es">Versión en español</a></div>
+<nav class="lgl__tabs" aria-label="Platform legal documents">{tabs(True)}</nav>
+<div class="prose">
+{g["en"]}
+</div>
+</section>
+</div>"""
+        lds = [{"@context": "https://schema.org", "@type": "WebPage", "name": g["h1"], "alternateName": g["h1_en"], "description": g["description"],
+                "url": SITE + path, "inLanguage": ["es-ES", "en"], "dateModified": g["updated"],
+                "publisher": {"@type": "Organization", "name": "NEXGENT AI SYSTEMS, S.L.", "alternateName": "NexGent", "url": SITE}},
+               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                   {"@type": "ListItem", "position": 1, "name": "Inicio", "item": f"{SITE}/"},
+                   {"@type": "ListItem", "position": 2, "name": "Legal", "item": f"{SITE}/legal"},
+                   {"@type": "ListItem", "position": 3, "name": g["nav"], "item": SITE + path}]}]
+        out = page(g["title"], g["description"], path, body, lds, main_cls="page")
+        if "noindex" in out:
+            sys.exit(f"legales/{g['slug']}: la página no puede llevar noindex")
+        (ROOT / "plataforma" / f"{g['slug']}.html").write_text(out, encoding="utf-8")
+
+    # Pie de las páginas estáticas: enlaces legales de la plataforma, y comprobación de que /legal no tiene huecos
+    for f in ("index.html", "legal.html", "404.html", "empresa-3d.html"):
+        fp = ROOT / f
+        if fp.exists():
+            t = fp.read_text(encoding="utf-8")
+            if "<!-- legal:foot -->" in t:
+                t = re.sub(r"<!-- legal:foot -->.*?<!-- /legal:foot -->", lambda m: f"<!-- legal:foot -->{legalfoot()}<!-- /legal:foot -->", t, flags=re.S)
+                fp.write_text(t, encoding="utf-8")
+    lg = (ROOT / "legal.html").read_text(encoding="utf-8")
+    bad = re.search(r"\[PENDIENTE|[Pp]lantilla pendiente|lorem ipsum", lg)
+    if bad:
+        sys.exit(f"legal.html: queda un dato sin rellenar: {bad.group(0)}")
+
     # Pie de las páginas estáticas: columna «Soluciones»
     for f in ("index.html", "legal.html", "404.html", "empresa-3d.html"):
         fp = ROOT / f
@@ -650,7 +755,7 @@ def build():
     # Sitemap: conserva las URLs que no son del blog ni landings, y pone lastmod a todo
     sm = ROOT / "sitemap.xml"
     old = re.findall(r"<loc>(.*?)</loc>", sm.read_text(encoding="utf-8")) if sm.exists() else []
-    lurls = {f"{SITE}/{l['slug']}" for l in LANDINGS} | {f"{SITE}/{p['slug']}" for p in PAGINAS}
+    lurls = {f"{SITE}/{l['slug']}" for l in LANDINGS} | {f"{SITE}/{p['slug']}" for p in PAGINAS} | {f"{SITE}/plataforma/{g['slug']}" for g in LEGALES}
     other = [u for u in old if "/blog" not in u and u not in lurls]
     def file_for(u):
         path = u[len(SITE):].strip("/") or "index"
@@ -658,6 +763,7 @@ def build():
     urls = [(u, git_date(file_for(u))) for u in other]
     urls += [(f"{SITE}/{l['slug']}", l.get("updated", l["date"])) for l in LANDINGS]
     urls += [(f"{SITE}/{p['slug']}", p.get("updated", p["date"])) for p in PAGINAS]
+    urls += [(f"{SITE}/plataforma/{g['slug']}", g["updated"]) for g in LEGALES]
     urls += [(f"{SITE}/blog", max(p.get("updated", p["date"]) for p in posts) if posts else None)]
     for c in CATS:
         ds = [p.get("updated", p["date"]) for p in posts if p["category"] == c["slug"]]

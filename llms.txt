@@ -22,6 +22,9 @@
 - [Calculadora de llamadas perdidas](https://www.nexgent.io/calculadora-llamadas-perdidas): estima cuántas llamadas se quedan sin coger en una red, cuántas citas se pierden y cuánto dinero suponen al mes, sede por sede.
 - [NexGent 3D](https://www.nexgent.io/empresa-3d): plataforma que muestra cualquier empresa en 3D y en directo, con un equipo de agentes de IA que trabaja 24/7 y con los que se habla por texto y voz.
 - [Blog](https://www.nexgent.io/blog): casos de éxito, franquicias, WhatsApp e IA, voz e IA, atención al cliente y guías.
+- [Política de privacidad de la plataforma Nexi](https://www.nexgent.io/plataforma/privacidad): qué datos trata la plataforma, para qué, con qué proveedores y cómo ejercer los derechos; en español e inglés.
+- [Condiciones del servicio de la plataforma Nexi](https://www.nexgent.io/plataforma/terminos): condiciones de acceso y uso de la plataforma; en español e inglés.
+- [Eliminación de datos](https://www.nexgent.io/plataforma/eliminacion-datos): pasos para pedir que se eliminen los datos de la plataforma Nexi; en español e inglés.
 
 ## Artículos
 

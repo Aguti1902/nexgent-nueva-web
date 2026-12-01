@@ -32,6 +32,10 @@
   }
   window.nexgentCookies=show;
   var v=get();
+  // En las páginas legales de la plataforma el aviso no se abre solo, para que nada tape el texto.
+  // Sin elección guardada la analítica sigue desactivada.
+  var legal=/^\/plataforma(\/|$)/.test(location.pathname);
   if(v==="granted"||v==="denied"){apply(v)}
+  else if(legal){}
   else if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",show)}else{show()}
 })();

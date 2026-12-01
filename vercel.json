@@ -66,6 +66,21 @@
       "source": "/cookies",
       "destination": "/legal#cookies",
       "permanent": true
+    },
+    {
+      "source": "/politica-privacidad",
+      "destination": "/plataforma/privacidad",
+      "statusCode": 301
+    },
+    {
+      "source": "/politica-de-privacidad",
+      "destination": "/plataforma/privacidad",
+      "statusCode": 301
+    },
+    {
+      "source": "/plataforma",
+      "destination": "/plataforma/privacidad",
+      "statusCode": 302
     }
   ],
   "headers": [
