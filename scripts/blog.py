@@ -275,9 +275,9 @@ def seo_desc(p):
 
 
 def seo_title(p):
-    """<title> del artículo: usa "seoTitle" si existe y añade « · NexGent» solo si cabe en 65 caracteres."""
+    """<title> del artículo: usa "seoTitle" si existe y añade « · NexGent» solo si cabe en 60 caracteres."""
     t = p.get("seoTitle") or p["title"]
-    return f"{t} · NexGent" if len(t) + 10 <= 65 else t
+    return f"{t} · NexGent" if len(t) + 10 <= 60 else t
 
 
 def page(title, description, canonical, body, jsonld=None, og_type="website", image=None, main_cls="bx", extra_css=""):
