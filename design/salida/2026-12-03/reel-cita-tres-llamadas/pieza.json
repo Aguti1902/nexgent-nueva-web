@@ -1,0 +1,6 @@
+{"tipo":"historia","etiqueta":"Ejemplo ilustrativo","fondo":"design/salida/2026-12-03/reel-cita-tres-llamadas/fondo.png","diapositivas":[
+{"tipo":"portada","titulo":"«¿Puedo pasar mi cita al jueves?»","texto":"Son casi las once. La clienta quiere mover su cita."},
+{"tipo":"texto","titulo":"La sede abrió a las 10 y cerró a las 21","texto":"Mañana alguien tendrá que llamarla. Y si no la pilla, otra vez.","video_fondo":"design/salida/2026-12-03/reel-cita-tres-llamadas/clip.mp4"},
+{"tipo":"texto","titulo":"Con IA, responde al momento","texto":"Con los huecos reales de la agenda de su sede. Ella elige uno."},
+{"tipo":"lista","titulo":"Y la agenda se ordena sola","items":["Cita movida","Hueco liberado","Recordatorio el día antes"]},
+{"tipo":"cta","titulo":"IA a medida para redes de franquicia","texto":"Lo que no tiene claro pasa a una persona del equipo.","boton":"nexgent.io"}]}

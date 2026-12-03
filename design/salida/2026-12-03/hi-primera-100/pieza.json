@@ -1,0 +1,33 @@
+{
+ "tipo": "historia",
+ "etiqueta": "NexGent",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "La primera empresa en España",
+   "texto": "que ha implantado IA en más de 100 franquicias."
+  },
+  {
+   "tipo": "dato",
+   "numero": "+100",
+   "titulo": "franquicias con nuestra IA implantada",
+   "texto": "Soluciones a medida para redes de franquicia."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Qué hace en cada sede",
+   "items": [
+    "Contesta el WhatsApp y da citas",
+    "Coge el teléfono",
+    "Recuerda las citas por WhatsApp"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "¿Diriges una red de franquicias?",
+   "texto": "Te contamos cómo sería en tus sedes.",
+   "boton": "Escríbenos por privado"
+  }
+ ],
+ "fondo": "design/salida/2026-12-03/hi-primera-100/fondo.png"
+}
