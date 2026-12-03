@@ -28,6 +28,7 @@
 
 ## Artículos
 
+- [Software para franquicias: ¿conectar la IA al tuyo o crear uno?](https://www.nexgent.io/blog/software-para-franquicias-ia-caso-real): qué necesita la IA del software de una red, cuándo conectarla al programa que ya usan las sedes y cuándo construir uno.
 - [Centralita virtual con IA para una red de franquicias: qué cambia](https://www.nexgent.io/blog/centralita-virtual-con-ia-franquicias): qué añade la IA a la centralita de siempre, cómo se conecta con un desvío en cada sede y qué pedir antes de elegir.
 - [¿Quién paga la IA en una franquicia? Monedero y consumo por sede](https://www.nexgent.io/blog/quien-paga-la-ia-en-una-franquicia): cómo repartir el coste de la IA entre central y franquiciados con pack por sede, monedero prepago y panel de consumo.
 - [Ingresos recurrentes para la central de una franquicia: más allá del royalty](https://www.nexgent.io/blog/ingresos-recurrentes-central-franquicia): servicios comunes por sede que dejan un ingreso recurrente a la central y cómo ponerles precio.
