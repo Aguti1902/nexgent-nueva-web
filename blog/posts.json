@@ -1,5 +1,13 @@
 [
  {
+  "slug": "desvio-de-llamadas-red-de-franquicias",
+  "title": "Desvío de llamadas en una red de franquicias: a dónde y cuándo",
+  "description": "Qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen, los errores más habituales y cómo revisarlo desde la central de la red.",
+  "category": "guias",
+  "date": "2026-12-04",
+  "minutes": 7
+ },
+ {
   "slug": "software-para-franquicias-ia-caso-real",
   "title": "Software para franquicias: ¿conectar la IA al tuyo o crear uno?",
   "description": "Antes de poner IA en una red hay que decidir sobre qué software trabaja: conectarla al que ya usan las sedes o construir uno. Así lo decidimos en un caso real.",
