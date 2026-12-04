@@ -53,6 +53,20 @@
 <li><strong>Apuntarlo</strong>: número, regla, destino y fecha de la prueba, en una hoja que vea la central.</li>
 </ol>
 
+<h2>Desvío de llamadas a otro número desde el móvil: los códigos</h2>
+<p>Si la sede usa un móvil, además del menú de ajustes, en la mayoría de operadores el desvío se puede activar marcando unos códigos estándar de la red móvil (GSM) y pulsando llamar. Sustituye «número» por el número de destino, con prefijo si hace falta:</p>
+<table>
+<thead><tr><th scope="col">Qué hace</th><th scope="col">Código para activarlo</th><th scope="col">Código para quitarlo</th></tr></thead>
+<tbody>
+<tr><td>Desviar todas las llamadas (incondicional)</td><td>**21*número#</td><td>##21#</td></tr>
+<tr><td>Desviar si no contesta</td><td>**61*número#</td><td>##61#</td></tr>
+<tr><td>Desviar si comunica</td><td>**67*número#</td><td>##67#</td></tr>
+<tr><td>Desviar si está apagado o sin cobertura</td><td>**62*número#</td><td>##62#</td></tr>
+<tr><td>Quitar todos los desvíos</td><td>—</td><td>##002#</td></tr>
+</tbody>
+</table>
+<p>Para comprobar si un desvío está activo se marca *#21#, *#61#, *#67# o *#62#. Algunos operadores y tarifas no admiten todos los códigos o tienen los suyos propios, así que conviene probarlo en una sede antes de pedirlo a toda la red. En una línea fija o en una centralita, el desvío se configura en el panel del operador o de la centralita, no con estos códigos.</p>
+
 <h2>Errores habituales en el desvío de llamadas</h2>
 <ul>
 <li><strong>Creer que está activo y no lo está.</strong> Un cambio de terminal, de tarifa o de operador puede borrar el desvío sin que nadie se entere.</li>
@@ -70,13 +84,15 @@
 <p>La central no necesita configurar el teléfono de cada sede, pero sí saber cómo está. Basta con una hoja compartida con, por cada sede, el número y su operador, la regla con la sede abierta y cerrada, el destino de cada regla y la fecha de la última prueba. Con una llamada de prueba periódica a cada sede, en hora punta y con la sede cerrada, los desvíos rotos aparecen antes de que los encuentren las clientas. Para saber cuántas llamadas se escapan hoy y en qué franjas, se puede empezar por la <a href="/calculadora-llamadas-perdidas">calculadora de llamadas perdidas</a>.</p>
 
 <h2>Cómo lo planteamos en NexGent</h2>
-<p>En NexGent desarrollamos soluciones de inteligencia artificial a medida para redes de franquicia, y nuestro modelo lleva meses funcionando en producción. Nexi atiende por teléfono y por WhatsApp en todas las sedes y da, cambia y confirma citas en la agenda real de cada una. Para el teléfono no hace falta cambiar de número ni de operador: cada sede activa un desvío hacia Nexi con las reglas que decida la red, y lo puede quitar cuando quiera. Qué exigirle lo contamos en <a href="/blog/recepcionista-virtual-ia-franquicias">recepcionista virtual con IA</a> y en <a href="/blog/centralita-virtual-con-ia-franquicias">centralita virtual con IA</a>.</p>
-<p>Para la central, además, deja de ser un gasto: es un servicio que la red ofrece a sus franquiciados y que puede convertirse en un ingreso recurrente, y cada sede tiene una forma de atender las llamadas que hoy se le escapan. Empezamos con un piloto de pago de 30 a 60 días en 2 a 5 sedes propias, con los criterios de éxito acordados por escrito. Si quieres verlo con tus sedes, <a href="/#contacto">pide un diagnóstico</a>.</p>
+<p>En NexGent desarrollamos soluciones de inteligencia artificial a medida para redes de franquicia, y nuestro modelo lleva meses funcionando en producción. Nexi, nuestro asistente de <a href="/ia-para-franquicias">IA para franquicias</a>, atiende por teléfono y por WhatsApp en todas las sedes y da, cambia y confirma citas en la agenda real de cada una. Para el teléfono no hace falta cambiar de número ni de operador: cada sede activa un desvío hacia Nexi con las reglas que decida la red, y lo puede quitar cuando quiera. Qué exigirle lo contamos en <a href="/blog/recepcionista-virtual-ia-franquicias">recepcionista virtual con IA</a> y en <a href="/blog/centralita-virtual-con-ia-franquicias">centralita virtual con IA</a>.</p>
+<p>Para la central, además, deja de ser un gasto: es un servicio que la red ofrece a sus franquiciados y que puede convertirse en un ingreso recurrente, y cada sede tiene una forma de atender las llamadas que hoy se le escapan. Empezamos con un piloto de pago de 30 días en 3 a 5 sedes propias, con los criterios de éxito acordados por escrito. Si quieres verlo con tus sedes, <a href="/#contacto">pide un diagnóstico</a>.</p>
 
 <h2>Preguntas frecuentes</h2>
 <div class="bxfaq">
 <details class="bxq"><summary>¿Qué tipo de desvío de llamadas conviene a una sede?</summary><div><p>Con la sede abierta, «si no contesta» y «si comunica»; con la sede cerrada, el incondicional. Así la recepción sigue cogiendo las llamadas que puede y solo se desvían las que se perderían.</p></div></details>
 <details class="bxq"><summary>¿Puede atender una IA las llamadas desviadas?</summary><div><p>Sí. Se desvía la línea de la sede al número del asistente, que contesta avisando de que es una IA, como exige el <a href="https://ai-act-service-desk.ec.europa.eu/es/ai-act/article-50" target="_blank" rel="noopener">artículo 50 del Reglamento europeo de IA</a>, consulta la agenda y da o cambia la cita. Lo que no puede resolver lo pasa a una persona.</p></div></details>
+<details class="bxq"><summary>¿Cómo se quita el desvío de llamadas?</summary><div><p>En un móvil, desde los ajustes de llamadas o marcando ##002#, que quita todos los desvíos; para quitar solo uno, ##21#, ##61#, ##67# o ##62#. En una fija o una centralita, desde el área de cliente del operador o el panel de la centralita. Después conviene hacer una llamada de prueba.</p></div></details>
+<details class="bxq"><summary>¿Hay que cambiar de número o de operador para desviar a una IA?</summary><div><p>No. La sede mantiene su número y su operador y solo activa un desvío hacia el número del asistente. Si un día la red decide dejarlo, basta con quitar el desvío.</p></div></details>
 </div>
 
 <p class="bxsrc">El ejemplo del martes en una sede es ilustrativo y no corresponde a ningún cliente. Las instrucciones de cada operador cambian; consulta siempre su ayuda oficial. Este artículo no es asesoramiento técnico ni jurídico.</p>
