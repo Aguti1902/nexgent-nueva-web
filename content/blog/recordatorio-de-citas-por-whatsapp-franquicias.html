@@ -1,0 +1,84 @@
+<!--meta
+{"title": "Recordatorios de citas por WhatsApp en una red de franquicias", "seoTitle": "Recordatorio de citas por WhatsApp en franquicias", "description": "Cómo montar el recordatorio de citas por WhatsApp en todas las sedes: cuándo enviarlo, plantillas listas para usar, qué hacer con las respuestas y qué medir.", "seoDescription": "Recordatorio de citas por WhatsApp en una red de franquicias: cuándo enviarlo, tres plantillas, qué hacer con las respuestas y qué medir desde la central.", "category": "franquicias", "date": "2026-12-07", "author": "Equipo NexGent", "cover": "pi2", "keywords": ["recordatorio de citas por WhatsApp", "recordatorio de cita WhatsApp", "plantilla recordatorio de cita", "mensaje recordatorio de cita", "recordatorio de citas", "WhatsApp para franquicias", "plantillas WhatsApp Business", "Nexi"]}
+-->
+<p>En casi todas las redes de franquicias alguien envía recordatorios de cita. El problema es cómo: una sede los manda a mano desde el móvil de la recepción, otra solo los días tranquilos, otra copia un texto distinto cada semana y otra no envía nada. Desde la central nadie sabe cuántas clientas recibieron el aviso, cuántas contestaron ni qué pasó con las que dijeron que no podían venir.</p>
+<p>El recordatorio de citas por WhatsApp es de las automatizaciones más sencillas de montar y de las que más se notan en la agenda, pero en una red solo funciona si se trata como una norma común y no como un hábito de cada sede. Esta guía explica cuándo enviarlo, qué decir, qué hacer con las respuestas y qué mirar desde la central.</p>
+
+<div class="bxkey">
+<p>En 30 segundos</p>
+<ul>
+<li>Un recordatorio automático por WhatsApp se envía con la <strong>API oficial</strong> y una <strong>plantilla de utilidad</strong> aprobada por Meta, sin promociones dentro.</li>
+<li>En una red conviene <strong>una plantilla común</strong> con datos variables por sede: nombre, dirección, fecha, hora y servicio.</li>
+<li>Lo que marca la diferencia no es el aviso, sino <strong>qué pasa cuando la clienta contesta</strong>: confirmar, cambiar o cancelar en la agenda real.</li>
+<li>La central necesita ver por sede <strong>confirmadas, cambios, cancelaciones y huecos recuperados</strong>.</li>
+</ul>
+</div>
+
+<h2>Qué es un recordatorio de cita por WhatsApp (y qué no es)</h2>
+<p>Es un mensaje que la empresa envía por su cuenta, sin que la clienta haya escrito antes, para recordarle una cita que ya tiene. Como lo inicia la empresa, WhatsApp exige que salga desde la <a href="/blog/api-oficial-whatsapp-business">API oficial de WhatsApp Business</a> y con una plantilla aprobada previamente por Meta. Además, la clienta tiene que haber aceptado recibir mensajes de la marca por WhatsApp, tal como explica Meta en su guía para <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in" target="_blank" rel="noopener">obtener el consentimiento</a>.</p>
+<p>Meta clasifica las plantillas en marketing, utilidad y autenticación. Un recordatorio es de <strong>utilidad</strong> si cumple dos condiciones: no tiene intención promocional y se refiere a algo concreto de la clienta, como su cita. Si al recordatorio se le añade una oferta («y si vienes, un 10 % en tu próximo servicio»), Meta lo trata como marketing, según sus <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization" target="_blank" rel="noopener">criterios de categorización de plantillas</a>. Eso cambia el precio y las condiciones de envío, así que conviene separar siempre el aviso de la promoción.</p>
+
+<h2>Cuándo enviarlo: los tres momentos</h2>
+<p>No hay una regla única, pero en las redes de servicios con cita (estética, clínicas, peluquerías, fisioterapia) se repite este esquema:</p>
+<table>
+<thead><tr><th scope="col">Momento</th><th scope="col">Para qué sirve</th><th scope="col">Qué debe incluir</th></tr></thead>
+<tbody>
+<tr><td>Al reservar</td><td>Confirma que la cita existe y deja el chat abierto para dudas.</td><td>Servicio, sede, fecha, hora y cómo cambiarla.</td></tr>
+<tr><td>El día antes</td><td>Es el recordatorio principal: da margen para cambiar o liberar el hueco.</td><td>Los mismos datos y botones para confirmar, cambiar o cancelar.</td></tr>
+<tr><td>Unas horas antes (opcional)</td><td>Útil en citas largas o con preparación previa.</td><td>Solo la hora, la dirección y cómo llegar.</td></tr>
+</tbody>
+</table>
+<p>La hora de envío también se decide para toda la red: una franja común, ni de noche ni tan tarde que no deje margen para recolocar el hueco.</p>
+
+<h2>Tres plantillas listas para adaptar</h2>
+<p>Estos textos son ejemplos que hemos redactado para este artículo. Las palabras entre llaves son variables que rellena el sistema con los datos de la cita. Meta revisa cada plantilla antes de aprobarla, así que el texto final puede requerir ajustes.</p>
+<p><strong>1. Confirmación al reservar</strong></p>
+<blockquote><p>Hola, {nombre}. Tu cita de {servicio} en {sede} está reservada para el {fecha} a las {hora}. La dirección es {dirección}. Si necesitas cambiarla, responde a este mensaje.</p></blockquote>
+<p><strong>2. Recordatorio del día antes</strong></p>
+<blockquote><p>Hola, {nombre}. Te recordamos tu cita de {servicio} mañana, {fecha}, a las {hora} en {sede}. ¿Nos confirmas si vienes?</p><p>[Confirmo] [Cambiar la cita] [Cancelar]</p></blockquote>
+<p><strong>3. Aviso el mismo día</strong></p>
+<blockquote><p>Hola, {nombre}. Te esperamos hoy a las {hora} en {sede}, {dirección}. Si te surge algo, avísanos por aquí.</p></blockquote>
+<p>Conviene que el nombre de la sede aparezca siempre (la clienta puede tener citas en varias), que los botones sean de respuesta rápida y que no haya ni una línea promocional.</p>
+
+<h2>Lo que cambia cuando son decenas de sedes</h2>
+<p>En una red de 50 o más sedes el recordatorio es un sistema, y hay que decidir varias cosas una vez para todas:</p>
+<ul>
+<li><strong>Desde qué número sale.</strong> Lo natural es que cada sede envíe desde su propio número, el mismo en el que las clientas ya le escriben. Lo explicamos en <a href="/blog/whatsapp-para-franquicias-numero-por-sede">WhatsApp para franquicias: un número por sede</a>.</li>
+<li><strong>Qué plantilla se usa.</strong> Una sola, aprobada una vez, con los datos de cada sede como variables. Así la marca habla igual en toda la red y un cambio se hace en un sitio.</li>
+<li><strong>De dónde salen los datos.</strong> El recordatorio tiene que leer la agenda real de cada sede. Si la cita se cambia en recepción y el recordatorio no se entera, el aviso llega con la hora equivocada.</li>
+<li><strong>Quién atiende las respuestas.</strong> Esta es la decisión que más se olvida, y la más importante.</li>
+</ul>
+
+<h2>Qué hacer cuando la clienta contesta</h2>
+<p>Si la clienta pulsa «Cambiar la cita» a las diez de la noche y la respuesta espera a que la recepción abra el chat al día siguiente, el hueco se pierde igual. La respuesta tiene que tener efecto en la agenda en el momento:</p>
+<ul>
+<li><strong>Confirmo:</strong> la cita queda marcada como confirmada y la sede lo ve.</li>
+<li><strong>Cambiar la cita:</strong> se le ofrecen huecos libres reales de esa sede y la cita se mueve sin intervención de la recepción.</li>
+<li><strong>Cancelar:</strong> el hueco se libera en la agenda y puede ofrecerse a otra clienta.</li>
+<li><strong>Una pregunta:</strong> se contesta si la respuesta es conocida o pasa a una persona de la sede.</li>
+</ul>
+<p>Además, cuando la clienta responde se abre una ventana de 24 horas en la que las respuestas de la empresa no se cobran. Si contesta fuera de horario, lo tratamos en <a href="/blog/cliente-escribe-fuera-de-horario">qué hacer cuando un cliente escribe fuera de horario</a>.</p>
+
+<h2>Errores habituales</h2>
+<ul>
+<li>Enviar desde el móvil personal de la encargada o con herramientas no oficiales.</li>
+<li>Meter una promoción en el recordatorio y que Meta lo reclasifique como marketing.</li>
+<li>Avisos que no leen la agenda real y anuncian citas ya movidas o canceladas.</li>
+<li>Escribir a clientas que no han dado su consentimiento para recibir mensajes por WhatsApp.</li>
+<li>Que cada sede tenga su propio texto y su propia hora de envío.</li>
+</ul>
+
+<h2>Qué medir desde la central</h2>
+<p>El recordatorio genera datos que hoy se pierden en los móviles de las sedes. Con todo centralizado, la red puede ver cada semana y por sede cuántos recordatorios se enviaron y se entregaron, cuántas clientas confirmaron, cuántas cambiaron o cancelaron con antelación, cuántos huecos liberados se volvieron a ocupar y cuántas respuestas quedaron sin contestar. Así se ve qué sede necesita ayuda.</p>
+
+<h2>Cómo lo hacemos en NexGent</h2>
+<p>Nexi, nuestro asistente de IA para redes de franquicias, envía los recordatorios desde la API oficial con la plantilla de la red, lee y escribe en la agenda de cada sede y gestiona las respuestas en el momento: confirma, cambia la cita a un hueco libre o la cancela y libera el hueco. También atiende por WhatsApp y por teléfono las consultas y reservas nuevas, y la central lo ve todo en un panel por sede.</p>
+<p>Para la central no es un gasto más: es un servicio que la red ofrece a sus franquiciados y que puede convertirse en un ingreso recurrente, mientras cada sede llena mejor su agenda. Empezamos con un piloto de pago de 30 a 60 días en 2 a 5 sedes propias, con los criterios de éxito acordados por escrito. Cómo se plantea lo contamos en <a href="/blog/piloto-ia-red-de-franquicias">el piloto de IA en una red de franquicias</a>. Si quieres verlo con tus sedes, <a href="/#contacto">pide un diagnóstico</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<div class="bxfaq">
+<details class="bxq"><summary>¿Un recordatorio de cita es una plantilla de utilidad o de marketing?</summary><div><p>Es de utilidad si solo informa de la cita de la clienta y no incluye nada promocional. Si se le añade una oferta o una recomendación de otros servicios, Meta lo considera marketing.</p></div></details>
+<details class="bxq"><summary>¿Cada sede necesita su propia plantilla?</summary><div><p>No. Lo práctico es una plantilla común para toda la red con variables (sede, dirección, fecha, hora y servicio) que se rellenan con los datos de cada cita.</p></div></details>
+</div>
+
+<p class="bxsrc">Las plantillas son ejemplos redactados por NexGent y no corresponden a ningún cliente. Las normas de WhatsApp cambian; consulta siempre la documentación oficial de Meta enlazada en el texto. Este artículo no es asesoramiento jurídico.</p>
