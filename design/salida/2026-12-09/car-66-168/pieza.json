@@ -1,0 +1,8 @@
+{"tipo":"carrusel","etiqueta":"Atención al cliente","fondo":"design/salida/2026-12-09/car-66-168/fondo.png","diapositivas":[
+{"tipo":"portada","titulo":"Tu sede abre unas 66 horas a la semana.","texto":"Tus clientes escriben las 168."},
+{"tipo":"dato","numero":"102 h","titulo":"a la semana con la sede cerrada","texto":"Noches, domingos y festivos. La semana tiene 168 horas.","nota":"Sede abierta de 10:00 a 21:00, de lunes a sábado"},
+{"tipo":"texto","titulo":"Justo ahí escriben muchos clientes","texto":"Para pedir cita, moverla o preguntar un precio. Y quien escribe de noche suele querer cita para mañana."},
+{"tipo":"texto","titulo":"Si nadie contesta, no esperan al lunes","texto":"Reservan en otro sitio. Y la sede ni se entera: no hay queja ni cancelación, solo una cita que nunca existió."},
+{"tipo":"texto","titulo":"La IA contesta a cualquier hora","texto":"Consulta la agenda real de la sede y reserva la cita al momento, también con el local cerrado."},
+{"tipo":"lista","titulo":"Lo que no debe resolver sola, pasa al equipo:","items":["Quejas y reclamaciones","Consultas delicadas o casos especiales","Cuando el cliente pide hablar con alguien"]},
+{"tipo":"cta","titulo":"Somos la primera empresa en España que ha implantado IA en más de 100 franquicias.","texto":"¿Diriges una red de franquicias? Escríbenos por privado.","boton":"nexgent.io/reunion"}]}
