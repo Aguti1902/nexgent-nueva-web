@@ -1,5 +1,13 @@
 [
  {
+  "slug": "indicadores-atencion-al-cliente-franquicias",
+  "title": "Indicadores de atención al cliente en una red de franquicias",
+  "description": "Ocho indicadores de atención al cliente que la central de una red de franquicias debería ver sede a sede, cómo compararlos y qué hacer con ellos cada mes.",
+  "category": "atencion-al-cliente",
+  "date": "2026-12-11",
+  "minutes": 7
+ },
+ {
   "slug": "asistente-virtual-para-empresas-caso-real",
   "title": "Asistente virtual para empresas con varias sedes: un caso real",
   "description": "Qué es un asistente virtual para empresas, qué hace por WhatsApp y por teléfono en cada sede y qué no hace, contado desde una red real de más de 230 centros.",
@@ -18,7 +26,7 @@
  {
   "slug": "como-medir-piloto-ia-red-de-franquicias",
   "title": "Cómo medir un piloto de IA en una red de franquicias",
-  "description": "Foto de partida, sede de control, seis indicadores y una regla de decisión escrita: así se mide un piloto de IA de 30 días en 3 a 5 sedes propias de la red.",
+  "description": "Foto de partida, sede de control, seis indicadores y una regla de decisión escrita: así se mide un piloto de IA de 30 a 60 días en 2 a 5 sedes propias de la red.",
   "category": "guias",
   "date": "2026-12-08",
   "minutes": 9
@@ -154,7 +162,7 @@
  {
   "slug": "piloto-ia-red-de-franquicias",
   "title": "Cómo es un piloto de IA en una red de franquicias",
-  "description": "Un piloto de pago de 30 días en 3 a 5 sedes propias, con el éxito acordado por escrito. Así se prueba la IA en una red de franquicias antes de desplegarla, paso a paso.",
+  "description": "Un piloto de pago de 30 a 60 días en 2 a 5 sedes propias, con el éxito acordado por escrito. Así se prueba la IA en una red de franquicias antes de desplegarla.",
   "category": "franquicias",
   "date": "2026-11-14",
   "minutes": 11
