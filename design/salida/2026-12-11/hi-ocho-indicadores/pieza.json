@@ -1,0 +1,5 @@
+{"tipo":"historia","etiqueta":"Nuevo en el blog","fondo":"design/salida/2026-12-11/hi-ocho-indicadores/fondo.png","diapositivas":[
+{"tipo":"portada","titulo":"¿Sabes qué sede pierde más llamadas?","texto":"La central lo sabe todo de cada sede… menos cómo atiende."},
+{"tipo":"lista","titulo":"¿Llega el cliente a la sede?","items":["Contactos por canal y franja","Contactos sin respuesta","Tiempo hasta la primera respuesta","Contactos que acaban en cita"]},
+{"tipo":"lista","titulo":"¿Y se cumple la cita?","items":["Casos pasados al equipo","Confirmaciones y cancelaciones","Ausencias","Consumo por sede"]},
+{"tipo":"cta","titulo":"Ocho indicadores bastan. Te los contamos en el blog","texto":"Indicadores de atención al cliente en una red de franquicias.","boton":"Enlace en la bio"}]}
