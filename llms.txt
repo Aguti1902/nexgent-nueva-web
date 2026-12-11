@@ -28,10 +28,12 @@
 
 ## Artículos
 
+- [Indicadores de atención al cliente en una red de franquicias](https://www.nexgent.io/blog/indicadores-atencion-al-cliente-franquicias): ocho indicadores que la central debería ver sede a sede, cómo comparar sedes de distinto tamaño, de dónde sacar los datos hoy y qué revisar cada semana, mes y trimestre.
 - [Agente de IA en WhatsApp para franquicias: qué hace y qué ve la central](https://www.nexgent.io/blog/agente-ia-whatsapp-franquicias): qué hace un agente de IA en el WhatsApp de cada sede, en qué se diferencia de un chatbot de reglas, qué permite Meta y qué ve la central en el panel.
 - [Cómo medir un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/como-medir-piloto-ia-red-de-franquicias): foto de partida, sede de control, seis indicadores y una regla de decisión escrita para un piloto de 30 días en 3 a 5 sedes propias.
 - [Recordatorios de citas por WhatsApp en una red de franquicias](https://www.nexgent.io/blog/recordatorio-de-citas-por-whatsapp-franquicias): cuándo enviarlos, plantillas, qué hacer con las respuestas y qué medir en todas las sedes.
 - [Desvío de llamadas en una red de franquicias: a dónde y cuándo](https://www.nexgent.io/blog/desvio-de-llamadas-red-de-franquicias): qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen y cómo revisarlo desde la central.
+- [Asistente virtual para empresas con varias sedes: un caso real](https://www.nexgent.io/blog/asistente-virtual-para-empresas-caso-real): qué hace un asistente virtual por WhatsApp y por teléfono en cada sede y qué no hace.
 - [Software para franquicias: ¿conectar la IA al tuyo o crear uno?](https://www.nexgent.io/blog/software-para-franquicias-ia-caso-real): qué necesita la IA del software de una red, cuándo conectarla al programa que ya usan las sedes y cuándo construir uno.
 - [Centralita virtual con IA para una red de franquicias: qué cambia](https://www.nexgent.io/blog/centralita-virtual-con-ia-franquicias): qué añade la IA a la centralita de siempre, cómo se conecta con un desvío en cada sede y qué pedir antes de elegir.
 - [¿Quién paga la IA en una franquicia? Monedero y consumo por sede](https://www.nexgent.io/blog/quien-paga-la-ia-en-una-franquicia): cómo repartir el coste de la IA entre central y franquiciados con pack por sede, monedero prepago y panel de consumo.
