@@ -28,6 +28,8 @@
 
 ## Artículos
 
+- [Buzón de voz en empresas con varias sedes: qué poner en su lugar](https://www.nexgent.io/blog/buzon-de-voz-empresa-varias-sedes): cuándo tiene sentido dejarlo, cómo desactivarlo sin borrar los demás desvíos y cuatro destinos que pueden sustituirlo.
+- [Manual de franquicia: cómo incluir la atención al cliente](https://www.nexgent.io/blog/manual-de-franquicia-atencion-al-cliente): qué debe decir el manual sobre canales, horarios, guiones, citas y derivaciones, y cómo comprobar que cada sede lo cumple.
 - [Indicadores de atención al cliente en una red de franquicias](https://www.nexgent.io/blog/indicadores-atencion-al-cliente-franquicias): ocho indicadores que la central debería ver sede a sede, cómo comparar sedes de distinto tamaño, de dónde sacar los datos hoy y qué revisar cada semana, mes y trimestre.
 - [Agente de IA en WhatsApp para franquicias: qué hace y qué ve la central](https://www.nexgent.io/blog/agente-ia-whatsapp-franquicias): qué hace un agente de IA en el WhatsApp de cada sede, en qué se diferencia de un chatbot de reglas, qué permite Meta y qué ve la central en el panel.
 - [Cómo medir un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/como-medir-piloto-ia-red-de-franquicias): foto de partida, sede de control, seis indicadores y una regla de decisión escrita para un piloto de 30 días en 3 a 5 sedes propias.
