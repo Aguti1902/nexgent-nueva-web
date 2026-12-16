@@ -141,7 +141,7 @@
   "description": "Qué pagas por un bot de WhatsApp: lo que cobra Meta por mensaje, lo que cobra el proveedor y la puesta en marcha, y cómo calcularlo por sede en una red.",
   "category": "guias",
   "date": "2026-11-20",
-  "minutes": 12
+  "minutes": 14
  },
  {
   "slug": "caso-hello-nails-ia-red-de-franquicias",
@@ -194,9 +194,9 @@
  {
   "slug": "api-oficial-whatsapp-business",
   "title": "API oficial de WhatsApp Business: qué es y por qué importa",
-  "description": "App, app Business o API oficial de WhatsApp: diferencias, riesgos de los atajos, cómo cobra Meta desde 2025, límites de envío y qué permite la API a una red de franquicias.",
+  "description": "App, app Business o API oficial de WhatsApp: diferencias, riesgos de los atajos, cómo cobra Meta en 2026, límites de envío y qué permite la API a una red de franquicias.",
   "category": "whatsapp-e-ia",
   "date": "2026-11-14",
-  "minutes": 14
+  "minutes": 15
  }
 ]
