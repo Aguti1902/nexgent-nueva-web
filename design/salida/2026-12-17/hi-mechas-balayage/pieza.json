@@ -1,0 +1,38 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Redes de peluquerías",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Un salón dice «mechas». Otro, «balayage».",
+   "texto": "Y la central no puede comparar sus agendas."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Lo fija la central:",
+   "items": [
+    "Los nombres de los servicios",
+    "La duración de referencia",
+    "Las preguntas antes de confirmar",
+    "La norma de cambios y cancelaciones"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Lo fija cada salón:",
+   "items": [
+    "Qué servicios ofrece",
+    "Horarios, festivos y vacaciones",
+    "Los ajustes según su equipo",
+    "Si acepta gente sin cita"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "¿Diriges una red de peluquerías?",
+   "texto": "En NexGent desarrollamos soluciones de inteligencia artificial a medida para redes de franquicia.",
+   "boton": "Escríbenos por privado"
+  }
+ ],
+ "fondo": "design/salida/2026-12-17/hi-mechas-balayage/fondo.png"
+}

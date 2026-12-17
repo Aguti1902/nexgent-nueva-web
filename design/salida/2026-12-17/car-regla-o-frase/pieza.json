@@ -1,0 +1,43 @@
+{
+ "tipo": "carrusel",
+ "etiqueta": "Manual de franquicia",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "«Atender con amabilidad y rapidez.»",
+   "texto": "Eso no es una regla."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "¿Y la atención al cliente?",
+   "texto": "El manual de una red explica cómo se monta el local y cómo se presta el servicio. La atención al cliente, muchas veces, cabe en un párrafo."
+  },
+  {
+   "tipo": "antes_despues",
+   "antes": "Contestar los mensajes cuanto antes",
+   "despues": "Ningún mensaje recibido en horario se queda sin respuesta al cierre"
+  },
+  {
+   "tipo": "antes_despues",
+   "antes": "Gestionar bien las citas",
+   "despues": "Toda cita queda en la agenda en el momento"
+  },
+  {
+   "tipo": "antes_despues",
+   "antes": "Cuidar las quejas",
+   "despues": "Las reclamaciones van siempre a la persona encargada, con copia a la central"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "La prueba es sencilla",
+   "texto": "Si una regla no se puede comprobar con un dato, cada sede la entenderá a su manera."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "En NexGent desarrollamos soluciones de inteligencia artificial a medida para redes de franquicia.",
+   "texto": "¿Diriges una red? Lo vemos en 20 minutos.",
+   "boton": "nexgent.io/reunion"
+  }
+ ],
+ "fondo": "design/salida/2026-12-17/car-regla-o-frase/fondo.png"
+}

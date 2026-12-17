@@ -13,8 +13,9 @@ pieza.json:
   "tipo": "blog" | "post" | "carrusel" | "dato" | "linkedin" | "historia",
   "titulo": "…", "subtitulo": "…", "etiqueta": "Casos de éxito",
   "fondo": "ruta/a/imagen.jpg"            (opcional; si falta, fondo de marca),
-  "diapositivas": [ {"tipo":"portada"|"texto"|"dato"|"lista"|"cta", "titulo":"…", "texto":"…",
-                     "numero":"71 %", "items":["…"], "nota":"…"} ],      (carrusel)
+  "diapositivas": [ {"tipo":"portada"|"texto"|"dato"|"lista"|"cta"|"antes_despues", "titulo":"…", "texto":"…",
+                     "numero":"71 %", "items":["…"], "nota":"…",
+                     "antes":"…", "despues":"…"} ],      (carrusel; antes_despues tacha la frase «antes»)
   "numero": "71 %", "nota": "Fuente o periodo"                            (dato)
 }
 Salidas:
@@ -288,6 +289,28 @@ def slide_text(sl, W, H, P, i, n):
     return img
 
 
+def slide_antes_despues(sl, W, H, P, i, n):
+    """Arriba la frase «antes», apagada y tachada; abajo la de «después», iluminada."""
+    img = Image.blend(brand_bg(W, H, i), Image.new("RGB", (W, H), NIGHT), 0.35)
+    d = ImageDraw.Draw(img)
+    logo(img, P, P, 150)
+    y = 270
+    d.text((P, y), "Antes", font=font("semi", 34), fill=(140, 145, 158))
+    f, lines, s = fit_text(d, sl["antes"], "display", W - 2 * P, 240, 60, 40, 1.16)
+    y = draw_lines(d, (P, y + 62), lines, f, s, fill=(128, 133, 146), lh=1.16)
+    yl = y - int(len(lines) * int(s * 1.16))
+    for l in lines:
+        ym = yl + int(s * 0.66)
+        d.line([P - 6, ym, P + d.textlength(l, font=f) + 6, ym], fill=(170, 175, 188), width=5)
+        yl += int(s * 1.16)
+    y = max(y + 110, 640)
+    chip(img, d, P, y, "Después", 34)
+    f, lines, s = fit_text(d, sl["despues"], "display", W - 2 * P, 420, 80, 48, 1.1)
+    draw_lines(d, (P, y + 110), lines, f, s, lh=1.1)
+    footer(img, d, W, H, P, i, n)
+    return img
+
+
 def slide_cta(sl, W, H, P, i, n):
     img = brand_bg(W, H, i + 2)
     d = ImageDraw.Draw(img)
@@ -327,6 +350,8 @@ def carrusel(spec, out):
             save(img, out, "post.jpg")
         elif t == "cta":
             save(slide_cta(sl, W, H, P, i, n), out, f"{i:02d}.jpg")
+        elif t == "antes_despues":
+            save(slide_antes_despues(sl, W, H, P, i, n), out, f"{i:02d}.jpg")
         else:
             save(slide_text(sl, W, H, P, i, n), out, f"{i:02d}.jpg")
 

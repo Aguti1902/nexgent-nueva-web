@@ -31,6 +31,10 @@ Después de añadir portadas: `python3 scripts/blog.py`.
 - Presupuesto: cada fondo cuesta unos 0,5 créditos de Higgsfield. Máximo 8 fondos por turno. Si el saldo baja de 10 créditos, usa el fondo de marca sin IA (sin `fondo` en el JSON) y avisa en el panel.
 - Tipografía: Inter Tight (titulares) e Inter (texto), en `design/fonts` (licencia OFL).
 
+## Antes y después (carrusel)
+
+- Diapositiva `tipo: "antes_despues"` con `antes` y `despues`: arriba la frase apagada y tachada, abajo la nueva, iluminada.
+
 ## Historias de Instagram
 
 - `tipo: "historia"` con `diapositivas` (igual que el carrusel: portada, texto, dato, lista, cta) da `h01.jpg`, `h02.jpg`… en 1080×1920.

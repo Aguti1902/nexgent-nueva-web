@@ -1,0 +1,34 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Nuevo en el blog",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "«¿Tenéis hueco esta tarde para mechas?»",
+   "texto": "Sábado, 11:20. Y quien lo lee lleva guantes y un bol de tinte."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Antes de dar la cita, pregunta:",
+   "items": [
+    "Qué servicio quiere",
+    "Si lleva color y el largo del pelo",
+    "Si quiere ir con alguien en concreto",
+    "En qué salón le viene mejor",
+    "Nombre y teléfono"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Son pocas preguntas",
+   "texto": "Pero hay que hacerlas siempre. Si falta un dato, la agenda se descuadra."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "La guía para redes de peluquerías, en el blog",
+   "texto": "Qué preguntar, qué reglas fijar y qué no debe resolver sola una IA.",
+   "boton": "Enlace en la bio"
+  }
+ ],
+ "fondo": "design/salida/2026-12-17/hi-hueco-mechas/fondo.png"
+}
