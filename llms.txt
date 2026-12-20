@@ -25,6 +25,7 @@
 - [Política de privacidad de la plataforma Nexi](https://www.nexgent.io/plataforma/privacidad): qué datos trata la plataforma, para qué, con qué proveedores y cómo ejercer los derechos; en español e inglés.
 - [Condiciones del servicio de la plataforma Nexi](https://www.nexgent.io/plataforma/terminos): condiciones de acceso y uso de la plataforma; en español e inglés.
 - [Eliminación de datos](https://www.nexgent.io/plataforma/eliminacion-datos): pasos para pedir que se eliminen los datos de la plataforma Nexi; en español e inglés.
+- [Aviso legal, privacidad y cookies de la web](https://www.nexgent.io/legal): titular de la web, datos que trata y cookies que usa.
 
 ## Artículos
 
@@ -35,7 +36,7 @@
 - [Manual de franquicia: cómo incluir la atención al cliente](https://www.nexgent.io/blog/manual-de-franquicia-atencion-al-cliente): qué debe decir el manual sobre canales, horarios, guiones, citas y derivaciones, un ejemplo de capítulo para adaptar y cómo comprobar que cada sede lo cumple.
 - [Indicadores de atención al cliente en una red de franquicias](https://www.nexgent.io/blog/indicadores-atencion-al-cliente-franquicias): ocho indicadores que la central debería ver sede a sede, cómo se calculan con un ejemplo de tres sedes, cómo comparar sedes de distinto tamaño, de dónde sacar los datos hoy y qué revisar cada semana, mes y trimestre.
 - [Agente de IA en WhatsApp para franquicias: qué hace y qué ve la central](https://www.nexgent.io/blog/agente-ia-whatsapp-franquicias): qué hace un agente de IA en el WhatsApp de cada sede, en qué se diferencia de un chatbot de reglas, qué permite Meta y qué ve la central en el panel.
-- [Cómo medir un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/como-medir-piloto-ia-red-de-franquicias): foto de partida, sede de control, seis indicadores y una regla de decisión escrita para un piloto de 30 días en 3 a 5 sedes propias.
+- [Cómo medir un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/como-medir-piloto-ia-red-de-franquicias): foto de partida, sede de control, seis indicadores, cuántas citas hacen falta para fiarse del resultado y una regla de decisión escrita.
 - [Recordatorios de citas por WhatsApp en una red de franquicias](https://www.nexgent.io/blog/recordatorio-de-citas-por-whatsapp-franquicias): cuándo enviarlos, plantillas, qué hacer con las respuestas y qué medir en todas las sedes.
 - [Desvío de llamadas en una red de franquicias: a dónde y cuándo](https://www.nexgent.io/blog/desvio-de-llamadas-red-de-franquicias): qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen y cómo revisarlo desde la central.
 - [Asistente virtual para empresas con varias sedes: un caso real](https://www.nexgent.io/blog/asistente-virtual-para-empresas-caso-real): qué hace un asistente virtual por WhatsApp y por teléfono en cada sede y qué no hace.
