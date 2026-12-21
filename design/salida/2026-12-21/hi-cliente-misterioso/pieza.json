@@ -1,0 +1,34 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Nuevo en el blog",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "¿Y si hoy llamas a tus sedes como un cliente más?",
+   "texto": "El cliente misterioso, por teléfono y WhatsApp."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Qué probar en cada sede:",
+   "items": [
+    "Pedir cita en hora tranquila",
+    "Pedir cita en hora punta",
+    "Llamar con la sede cerrada",
+    "Escribir: un precio, y una cita de noche",
+    "Cambiar una cita ya dada"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Avisa a la red y cancela las citas de prueba",
+   "texto": "Sirve para encontrar patrones, no para señalar a una persona."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "El cuestionario de ocho preguntas, en el blog",
+   "texto": "Un punto por cada «sí». Igual para todas las sedes.",
+   "boton": "Enlace en la bio"
+  }
+ ],
+ "fondo": "design/salida/2026-12-21/hi-cliente-misterioso/fondo.png"
+}

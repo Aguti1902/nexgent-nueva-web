@@ -10,7 +10,7 @@ Uso:  python3 design/render.py <pieza.json> <carpeta_salida>
 
 pieza.json:
 {
-  "tipo": "blog" | "post" | "carrusel" | "dato" | "linkedin" | "historia",
+  "tipo": "blog" | "post" | "carrusel" | "dato" | "linkedin" | "historia" | "chat",
   "titulo": "…", "subtitulo": "…", "etiqueta": "Casos de éxito",
   "fondo": "ruta/a/imagen.jpg"            (opcional; si falta, fondo de marca),
   "diapositivas": [ {"tipo":"portada"|"texto"|"dato"|"lista"|"cta"|"antes_despues", "titulo":"…", "texto":"…",
@@ -24,6 +24,8 @@ Salidas:
   carrusel  -> 01.jpg, 02.jpg… (1080x1350) y portada en post.jpg
   dato      -> dato.jpg (1080x1350)
   linkedin  -> linkedin.jpg (1200x1200)
+  chat      -> post.jpg (1080x1350): titular arriba, conversación de ejemplo en burbujas y frase de cierre.
+               Campos: titulo, etiqueta, mensajes [{"de":"sede"|"cliente","nombre":"…","hora":"…","texto":"…"}], cierre, nota
   banner    -> banner.jpg (1584x396, portada de perfil de LinkedIn; texto en la mitad derecha)
   historia  -> h01.jpg, h02.jpg… (1080x1920, historias de Instagram a pantalla completa). Usa
                "diapositivas" (portada, dato, texto, lista, cta). El texto queda entre y=260 e y=1580,
@@ -356,6 +358,45 @@ def carrusel(spec, out):
             save(slide_text(sl, W, H, P, i, n), out, f"{i:02d}.jpg")
 
 
+def chat(spec, out):
+    """Post 1080x1350 con una conversación genérica (sin imitar ninguna app)."""
+    W, H, P = 1080, 1350, 80
+    img = Image.blend(bg_from(spec, W, H), Image.new("RGB", (W, H), NIGHT), 0.62)
+    d = ImageDraw.Draw(img)
+    logo(img, P, P, 190)
+    y = 210
+    f, lines, s = fit_text(d, spec["titulo"], "display", W - 2 * P, 270, 88, 52, 1.04)
+    y = draw_lines(d, (P, y), lines, f, s, lh=1.04) + 56
+    ft, fn, fh = font("medium", 38), font("semi", 28), font("display", 40)
+    for m in spec.get("mensajes", []):
+        mio = m.get("de") == "sede"
+        ll = wrap(d, m["texto"], ft, 660)
+        hw = d.textlength(m.get("nombre", ""), font=fn) + 40 + d.textlength(m.get("hora", ""), font=fh)
+        bw = int(max([d.textlength(l, font=ft) for l in ll] + [hw]) + 72)
+        bh = 100 + len(ll) * 52 + 26
+        x = P if mio else W - P - bw
+        mk = Image.new("L", (bw, bh), 0)
+        ImageDraw.Draw(mk).rounded_rectangle([0, 0, bw - 1, bh - 1], radius=36, fill=255)
+        img.paste(Image.new("RGB", (bw, bh), (30, 36, 52)) if mio else gradient(bw, bh), (x, y), mk)
+        c1, c2 = (TURQ, WHITE) if mio else (NIGHT, NIGHT)
+        d.text((x + 36, y + 34), m.get("nombre", ""), font=fn, fill=c1)
+        if m.get("hora"):
+            d.text((x + bw - 36 - d.textlength(m["hora"], font=fh), y + 24), m["hora"], font=fh, fill=c2)
+        yy = y + 90
+        for l in ll:
+            d.text((x + 36, yy), l, font=ft, fill=c2)
+            yy += 52
+        y += bh + 30
+    if spec.get("cierre"):
+        fc, cl, cs = fit_text(d, spec["cierre"], "display", W - 2 * P, 130, 56, 40)
+        grad_text(img, (P, max(y + 30, H - P - 90 - int(len(cl) * cs * 1.06))), cl, fc, cs)
+    footer(img, d, W, H, P)
+    if spec.get("nota"):
+        t = spec["nota"]
+        d.text((W - P - d.textlength(t, font=font("text", 24)), H - P - 24), t, font=font("text", 24), fill=MUTED)
+    save(img, out, "post.jpg")
+
+
 def dato(spec, out):
     sl = {"tipo": "dato", "numero": spec["numero"], "titulo": spec.get("titulo"), "texto": spec.get("subtitulo"), "nota": spec.get("nota")}
     save(slide_text(sl, 1080, 1350, 80, 1, 1).crop((0, 0, 1080, 1350)), out, "dato.jpg")
@@ -567,7 +608,7 @@ def banner(spec, out):
 def main():
     spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     out = Path(sys.argv[2])
-    {"blog": blog, "post": post, "carrusel": carrusel, "dato": dato, "linkedin": linkedin, "historia": historia, "banner": banner}[spec["tipo"]](spec, out)
+    {"blog": blog, "post": post, "carrusel": carrusel, "dato": dato, "linkedin": linkedin, "historia": historia, "banner": banner, "chat": chat}[spec["tipo"]](spec, out)
     print("\n".join(sorted(p.name for p in out.glob("*.jpg") if not p.name.startswith("thumb-"))))
 
 

@@ -1,0 +1,47 @@
+{
+ "tipo": "carrusel",
+ "etiqueta": "Ley 10/2025",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "«Sean propios o franquiciados.»",
+   "texto": "Cuatro palabras de una ley que afectan a tu red."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Ley 10/2025, de atención a la clientela.",
+   "texto": "El plazo para adaptarse termina el 28 de diciembre de 2026."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "¿A quién obliga?",
+   "titulo": "Servicios básicos.",
+   "texto": "Y empresas o grupos que venden a consumidores con 250 trabajadores, o más de 50 M€ de facturación, o más de 43 M€ de balance."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "En la sede",
+   "titulo": "El cliente sale con su clave.",
+   "texto": "Si la empresa está obligada, cada local acepta la reclamación."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "¿Y la IA?",
+   "titulo": "Se puede usar.",
+   "texto": "Lo que no se puede es que sea la única puerta: quien pida una persona, habla con una persona."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Haz la prueba",
+   "titulo": "Llama a diez sedes con una queja inventada, avisando antes a los responsables.",
+   "texto": "¿Te dan una referencia? ¿Puedes hablar con alguien?"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "¿Tu sede más pequeña sabría qué hacer hoy?",
+   "texto": "NexGent · Soluciones de IA a medida para redes de franquicia",
+   "nota": "Información general. No es asesoramiento jurídico."
+  }
+ ],
+ "fondo": "design/salida/2026-12-21/li-car-ley-10-2025/fondo.png"
+}

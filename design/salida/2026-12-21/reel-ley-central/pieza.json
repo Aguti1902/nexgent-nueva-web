@@ -1,0 +1,36 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Ley 10/2025",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "«Eso lo lleva la central»",
+   "texto": "¿Cuántas veces se dice esto en tus sedes?"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Ley de atención a la clientela",
+   "titulo": "El 28 de diciembre termina el plazo para adaptarse",
+   "texto": "Obliga a servicios básicos y a empresas o grupos que venden a consumidores a partir de cierto tamaño."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Ejemplo de clave: SEDE 03 · 0147",
+   "titulo": "El cliente sale del local con su clave",
+   "texto": "Si tu empresa está obligada, cada local acepta la reclamación. También el franquiciado."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "¿Y un bot?",
+   "titulo": "Puede atender. Pero no puede ser la única opción",
+   "texto": "Quien pida una persona tiene que poder hablar con una."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "¿Tu sede más pequeña sabría qué hacer hoy?",
+   "texto": "La guía completa, en el blog. Información general, no asesoramiento jurídico.",
+   "boton": "Enlace en la bio"
+  }
+ ],
+ "fondo": "design/salida/2026-12-21/reel-ley-central/fondo.png"
+}

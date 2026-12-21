@@ -1,0 +1,20 @@
+{
+ "tipo": "chat",
+ "titulo": "Recordar la cita es la mitad del trabajo",
+ "mensajes": [
+  {
+   "de": "sede",
+   "nombre": "Sede",
+   "texto": "Hola, Marta. Te recordamos tu cita de mañana a las 11:00. ¿Nos confirmas si vienes?"
+  },
+  {
+   "de": "cliente",
+   "nombre": "Marta",
+   "hora": "22:04",
+   "texto": "No puedo. ¿Me la cambias al jueves?"
+  }
+ ],
+ "cierre": "La otra mitad es contestar a esto",
+ "nota": "Conversación de ejemplo",
+ "fondo": "design/salida/2026-12-21/ig-recordar-mitad/fondo.png"
+}

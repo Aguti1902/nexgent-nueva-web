@@ -1,0 +1,35 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Hoy termina el plazo",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Entra una queja en tu sede. ¿El cliente sale con una clave?",
+   "texto": "28 de diciembre: termina el plazo de la Ley 10/2025."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Un procedimiento corto para la sede:",
+   "items": [
+    "Apuntar qué ha pasado y qué pide",
+    "Dar la clave en ese momento",
+    "Entregar justificante si lo pide",
+    "Poner responsable y fecha límite",
+    "Cerrar solo con respuesta"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "kicker": "¿A quién obliga?",
+   "titulo": "No a todas las redes",
+   "texto": "A servicios básicos y a empresas o grupos que venden a consumidores con 250 trabajadores, o más de 50 M€ de facturación, o más de 43 M€ de balance. Si estás cerca, consulta a tu abogado."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "La guía para redes de franquicia, en el blog",
+   "texto": "Con el procedimiento paso a paso. Información general.",
+   "boton": "Enlace en la bio"
+  }
+ ],
+ "fondo": "design/salida/2026-12-21/hi-ley-clave/fondo.png"
+}

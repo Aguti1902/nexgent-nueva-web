@@ -1,0 +1,33 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Ley 10/2025",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Un bot puede atender. No puede ser la única puerta.",
+   "texto": "Lo dice la nueva ley de atención a la clientela."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "En las empresas obligadas",
+   "titulo": "Quien pida una persona, habla con una persona",
+   "texto": "En cualquier momento y desde el inicio. La ley no prohíbe la IA. Prohíbe el laberinto."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Haz la prueba en tu red:",
+   "items": [
+    "Llama y pide una persona",
+    "Escribe y pide una persona",
+    "Mira si hay salida en cada menú, buzón y bot"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qué cambia en una red de franquicias, en el blog",
+   "texto": "A quién obliga, qué pide y qué revisar. Información general.",
+   "boton": "Enlace en la bio"
+  }
+ ],
+ "fondo": "design/salida/2026-12-21/hi-bot-persona/fondo.png"
+}

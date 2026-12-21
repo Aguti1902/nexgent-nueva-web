@@ -35,6 +35,10 @@ Después de añadir portadas: `python3 scripts/blog.py`.
 
 - Diapositiva `tipo: "antes_despues"` con `antes` y `despues`: arriba la frase apagada y tachada, abajo la nueva, iluminada.
 
+## Conversación de ejemplo (post)
+
+- `tipo: "chat"` con `titulo`, `mensajes` (`de`: "sede" o "cliente", `nombre`, `hora`, `texto`), `cierre` y `nota`: burbujas genéricas, sin imitar ninguna app. Nombres siempre inventados y nota «Ejemplo».
+
 ## Historias de Instagram
 
 - `tipo: "historia"` con `diapositivas` (igual que el carrusel: portada, texto, dato, lista, cta) da `h01.jpg`, `h02.jpg`… en 1080×1920.

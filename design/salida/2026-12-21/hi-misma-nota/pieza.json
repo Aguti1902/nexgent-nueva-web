@@ -1,0 +1,30 @@
+{
+ "tipo": "historia",
+ "etiqueta": "Un ejemplo inventado",
+ "diapositivas": [
+  {
+   "tipo": "portada",
+   "titulo": "Dos sedes. Casi la misma nota. El arreglo, al revés.",
+   "texto": "Por qué no basta con mirar la media."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Sede A",
+   "titulo": "Contesta siempre, pero da el precio y se despide",
+   "texto": "No ofrece hora. Necesita un guion y un rato de formación."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Sede B",
+   "titulo": "Atiende de diez, cuando contesta",
+   "texto": "En hora punta no coge el teléfono. El equipo ya sabe hacerlo: no tiene manos libres."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "¿Cuál se parece más a tus sedes?",
+   "texto": "Desarrollamos soluciones de inteligencia artificial a medida para redes de franquicia.",
+   "boton": "Escríbenos por privado"
+  }
+ ],
+ "fondo": "design/salida/2026-12-21/hi-misma-nota/fondo.png"
+}
