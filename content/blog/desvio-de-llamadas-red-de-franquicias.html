@@ -1,5 +1,5 @@
 <!--meta
-{"title": "Desvío de llamadas en una red de franquicias: a dónde y cuándo", "seoTitle": "Desvío de llamadas en una red de franquicias: guía", "description": "Qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen, los errores más habituales y cómo revisarlo desde la central de la red.", "seoDescription": "Desvío de llamadas en una red de franquicias: qué tipo usar en cada sede, a dónde desviar, errores habituales y cómo revisarlo desde la central.", "category": "guias", "date": "2026-12-04", "updated": "2026-12-20", "author": "Equipo NexGent", "cover": "pi6", "imageAlt": "Líneas de luz turquesa y azul que salen de varios puntos y se reparten hacia otros nodos sobre fondo oscuro", "keywords": ["desvío de llamadas", "desviar llamadas", "desvío de llamadas a otro número", "desvío de llamadas centralita", "llamadas perdidas franquicias", "IA telefónica", "Nexi"]}
+{"title": "Desvío de llamadas en una red de franquicias: a dónde y cuándo", "seoTitle": "Desvío de llamadas en una red de franquicias: guía", "description": "Qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen, los errores más habituales y cómo revisarlo desde la central de la red.", "seoDescription": "Desvío de llamadas en una red de franquicias: qué tipo usar en cada sede, a dónde desviar, cómo activarlo y quitarlo, códigos y errores habituales.", "category": "guias", "date": "2026-12-04", "updated": "2026-12-21", "author": "Equipo NexGent", "cover": "pi6", "imageAlt": "Líneas de luz turquesa y azul que salen de varios puntos y se reparten hacia otros nodos sobre fondo oscuro", "keywords": ["desvío de llamadas", "desviar llamadas", "desvío de llamadas a otro número", "desvío de llamadas centralita", "quitar desvío de llamadas", "llamadas perdidas franquicias", "IA telefónica", "Nexi"]}
 -->
 <p>En muchas redes de franquicias el desvío de llamadas está configurado «a medias». Una sede desvía al móvil de la encargada, otra al buzón del operador, otra a la sede de al lado, y otra no desvía nada porque nadie recuerda cómo se hacía. La central no lo sabe hasta que una clienta se queja de que llamó tres veces y nadie le cogió el teléfono.</p>
 <p>Parece un ajuste menor, pero decide qué pasa con cada llamada que la sede no puede atender. Esta guía explica qué desvío necesita una sede, a dónde mandar esas llamadas, qué errores se repiten y cómo revisarlo desde la central.</p>
@@ -10,6 +10,7 @@
 <li>Una sede necesita, como mínimo, tres reglas: <strong>si no contesta</strong>, <strong>si comunica</strong> y <strong>fuera de horario</strong>.</li>
 <li>El destino importa más que la regla: desviar a un buzón que nadie escucha es casi lo mismo que no desviar.</li>
 <li>Los fallos típicos: desvío sin activar, a un móvil personal, en bucle o tapado por el buzón.</li>
+<li>Para <strong>quitar un desvío</strong>, anula solo la regla que sobra: ##002# las borra todas.</li>
 <li>La central necesita <strong>una hoja con la regla y el destino de cada número</strong>, y probarla.</li>
 </ul>
 </div>
@@ -75,6 +76,32 @@
 </ul>
 <p>Los nombres de los menús cambian con cada versión y cada fabricante. Lo importante en una red es que todas las sedes acaben con las mismas reglas y que alguien lo compruebe con una llamada de prueba, no el camino exacto para llegar a ellas.</p>
 
+<h2>Cómo quitar el desvío de llamadas en un móvil, un fijo o una centralita</h2>
+<p>Quitar un desvío es fácil. Lo que da problemas es quitar de más, o quitarlo sin saber a dónde irán después las llamadas. Este orden evita las dos cosas:</p>
+<ol>
+<li><strong>Mira qué hay activo.</strong> En un móvil, marca *#21#, *#61#, *#67# y *#62# y apunta el número que sale en cada uno. Es la copia de seguridad: si algo falla, sabrás cómo estaba.</li>
+<li><strong>Quita solo la regla que sobra.</strong> ##21# anula el desvío de todas las llamadas, ##61# el de «si no contesta», ##67# el de «si comunica» y ##62# el de «apagado o sin cobertura». <a href="https://www.vodafone.es/c/mvfes/desvio-llamadas/" target="_blank" rel="noopener">Vodafone</a> y <a href="https://www.lowi.es/asistencia/llamadas/como-desactivo-el-desvio-de-llamadas/" target="_blank" rel="noopener">Lowi</a>, por ejemplo, publican estos mismos códigos.</li>
+<li><strong>Deja ##002# para cuando quieras empezar de cero.</strong> Borra todos los desvíos a la vez, también los que sí querías, como el del buzón o el de la central.</li>
+<li><strong>Vuelve a consultar y llama.</strong> Repite el código de consulta y haz una llamada de prueba desde otro teléfono.</li>
+</ol>
+<p>Según el tipo de línea de la sede, el camino cambia:</p>
+<table>
+<thead><tr><th scope="col">Línea</th><th scope="col">Dónde se quita</th><th scope="col">Qué comprobar después</th></tr></thead>
+<tbody>
+<tr><td>Móvil</td><td>Con los códigos, en los ajustes de llamadas del teléfono o en la aplicación del operador.</td><td>Que no se ha ido también el desvío «si no contesta».</td></tr>
+<tr><td>Fijo</td><td>En el área de cliente o con el código que indique el operador para líneas fijas, que puede ser distinto al del móvil.</td><td>Que el teléfono suena en la sede y que el buzón no se ha quedado por delante.</td></tr>
+<tr><td>Centralita virtual</td><td>En el panel, en la regla de horario o en la extensión. Los códigos del móvil no sirven aquí.</td><td>Que el cambio vale para todos los horarios, también el de cierre y los festivos.</td></tr>
+</tbody>
+</table>
+
+<h3>Si el desvío no se quita</h3>
+<ul>
+<li><strong>El código da error.</strong> En algunos móviles que llaman por 4G (VoLTE) los códigos pueden no funcionar, como recoge <a href="https://selectra.es/internet-telefono/noticias/desvio-llamadas-2026-codigo-comprobar-anular" target="_blank" rel="noopener">Selectra</a> citando a O2. Prueba desde los ajustes del teléfono o la aplicación del operador.</li>
+<li><strong>El desvío no está en el teléfono.</strong> Si la sede tiene centralita, la regla puede estar en el panel y no en el terminal.</li>
+<li><strong>Vuelve a aparecer.</strong> Puede que alguien lo active a mano al cerrar, o que lo ponga un horario programado. Pregunta antes de volver a borrarlo.</li>
+</ul>
+<p>En una red conviene una norma más: ninguna sede quita un desvío sin avisar a la central y sin decir qué lo sustituye. Si no, la llamada que nadie coge vuelve a quedarse sonando.</p>
+
 <h2>Errores habituales en el desvío de llamadas</h2>
 <ul>
 <li><strong>Creer que está activo y no lo está.</strong> Un cambio de terminal, de tarifa o de operador puede borrar el desvío sin que nadie se entere.</li>
@@ -107,13 +134,14 @@
 
 <h2>Cómo lo planteamos en NexGent</h2>
 <p>En NexGent desarrollamos soluciones de inteligencia artificial a medida para redes de franquicia, y nuestro modelo lleva meses funcionando en producción. Nexi, nuestro asistente de <a href="/ia-para-franquicias">IA para franquicias</a>, atiende por teléfono y por WhatsApp en todas las sedes y da, cambia y confirma citas en la agenda real de cada una. Para el teléfono no hace falta cambiar de número ni de operador: cada sede activa un desvío hacia Nexi con las reglas que decida la red, y lo puede quitar cuando quiera. Qué exigirle lo contamos en <a href="/blog/recepcionista-virtual-ia-franquicias">recepcionista virtual con IA</a> y en <a href="/blog/centralita-virtual-con-ia-franquicias">centralita virtual con IA</a>, y cómo se cobra, en <a href="/blog/agente-de-voz-ia-franquicias">agente de voz con IA</a>.</p>
-<p>Para la central, además, deja de ser un gasto: es un servicio que la red ofrece a sus franquiciados y que puede convertirse en un ingreso recurrente, y cada sede tiene una forma de atender las llamadas que hoy se le escapan. Empezamos con un piloto de pago de 30 a 60 días en 2 a 5 sedes propias, con los criterios de éxito acordados por escrito. Si quieres verlo con tus sedes, <a href="/#contacto">pide un diagnóstico</a>.</p>
+<p>Para la central, además, deja de ser un gasto: es un servicio que la red ofrece a sus franquiciados y que puede convertirse en un ingreso recurrente, y cada sede tiene una forma de atender las llamadas que hoy se le escapan. Empezamos con un piloto de pago de 30 días en 3 a 5 sedes propias, con los criterios de éxito acordados por escrito. Si quieres verlo con tus sedes, <a href="/#contacto">pide un diagnóstico</a>.</p>
 
 <h2>Preguntas frecuentes</h2>
 <div class="bxfaq">
 <details class="bxq"><summary>¿Qué tipo de desvío de llamadas conviene a una sede?</summary><div><p>Con la sede abierta, «si no contesta» y «si comunica»; con la sede cerrada, el incondicional. Así la recepción sigue cogiendo las llamadas que puede y solo se desvían las que se perderían.</p></div></details>
 <details class="bxq"><summary>¿Puede atender una IA las llamadas desviadas?</summary><div><p>Sí. Se desvía la línea de la sede al número del asistente, que contesta avisando de que es una IA, como exige el <a href="https://ai-act-service-desk.ec.europa.eu/es/ai-act/article-50" target="_blank" rel="noopener">artículo 50 del Reglamento europeo de IA</a>, consulta la agenda y da o cambia la cita. Lo que no puede resolver lo pasa a una persona.</p></div></details>
 <details class="bxq"><summary>¿Cómo se quita el desvío de llamadas?</summary><div><p>En un móvil, desde los ajustes de llamadas o marcando ##002#, que quita todos los desvíos; para quitar solo uno, ##21#, ##61#, ##67# o ##62#. En una fija o una centralita, desde el área de cliente del operador o el panel de la centralita. Después conviene hacer una llamada de prueba.</p></div></details>
+<details class="bxq"><summary>¿Por qué tengo un desvío de llamadas activado si no lo he puesto yo?</summary><div><p>Lo más habitual es que sea el buzón de voz, que funciona como un desvío hacia el contestador del operador. También puede venir de una configuración antigua de la línea o de otra persona de la sede. Marca *#21#, *#61#, *#67# y *#62# para ver a qué número va cada regla. Si no reconoces el número, quita el desvío y consulta a tu operador.</p></div></details>
 <details class="bxq"><summary>¿Hay que cambiar de número o de operador para desviar a una IA?</summary><div><p>No. La sede mantiene su número y su operador y solo activa un desvío hacia el número del asistente. Si un día la red decide dejarlo, basta con quitar el desvío.</p></div></details>
 <details class="bxq"><summary>¿Cómo sé si tengo el desvío de llamadas activado?</summary><div><p>En un móvil, marcando *#21# (todas las llamadas), *#61# (si no contesta), *#67# (si comunica) o *#62# (sin cobertura) y pulsando llamar: el teléfono muestra si la regla está activa y a qué número desvía. En una fija o una centralita, se mira en el área de cliente del operador o en el panel de la centralita. Lo más fiable es una llamada de prueba desde otro teléfono.</p></div></details>
 <details class="bxq"><summary>¿Cómo se desvían las llamadas en un iPhone?</summary><div><p>Desde Ajustes › Teléfono › Desvío de llamadas (Ajustes › Apps › Teléfono en las versiones recientes de iOS). Ese menú solo desvía todas las llamadas; para desviar solo las que no se cogen o las que llegan con la línea ocupada se usan los códigos **61*número# y **67*número#, o el área de cliente del operador.</p></div></details>
