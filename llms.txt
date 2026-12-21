@@ -29,6 +29,7 @@
 
 ## Artículos
 
+- [Cliente misterioso en franquicias: prueba teléfono y WhatsApp](https://www.nexgent.io/blog/cliente-misterioso-franquicias): seis pruebas a distancia, un cuestionario de ocho preguntas con puntuación y qué hacer con el resultado de cada sede.
 - [Ley de atención al cliente: qué cambia en una red de franquicias](https://www.nexgent.io/blog/ley-atencion-al-cliente-franquicias): a quién obliga la Ley 10/2025 desde el 28 de diciembre de 2026, qué dice de los locales franquiciados, qué teléfono puede tener cada sede y cómo registrar una reclamación paso a paso.
 - [Cita en la peluquería por WhatsApp y teléfono: guía para redes](https://www.nexgent.io/blog/citas-peluqueria-whatsapp-telefono): los cinco datos para dar bien la cita, qué fija la central y qué cada salón, y qué no debe resolver sola una IA.
 - [Agente de voz con IA: qué es y cuándo compensa en una red](https://www.nexgent.io/blog/agente-de-voz-ia-franquicias): en qué se diferencia de un IVR y de un voicebot, cuándo compensa y cuándo no, cómo se cobra y cuántas llamadas caben en 500 minutos, y diez llamadas para probar a cualquier proveedor.
@@ -38,7 +39,7 @@
 - [Agente de IA en WhatsApp para franquicias: qué hace y qué ve la central](https://www.nexgent.io/blog/agente-ia-whatsapp-franquicias): qué hace un agente de IA en el WhatsApp de cada sede, en qué se diferencia de un chatbot de reglas, qué permite Meta y qué ve la central en el panel.
 - [Cómo medir un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/como-medir-piloto-ia-red-de-franquicias): foto de partida, sede de control, seis indicadores, cuántas citas hacen falta para fiarse del resultado y una regla de decisión escrita.
 - [Recordatorios de citas por WhatsApp en una red de franquicias](https://www.nexgent.io/blog/recordatorio-de-citas-por-whatsapp-franquicias): cuándo enviarlos, plantillas, qué hacer con las respuestas y qué medir en todas las sedes.
-- [Desvío de llamadas en una red de franquicias: a dónde y cuándo](https://www.nexgent.io/blog/desvio-de-llamadas-red-de-franquicias): qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen y cómo revisarlo desde la central.
+- [Desvío de llamadas en una red de franquicias: a dónde y cuándo](https://www.nexgent.io/blog/desvio-de-llamadas-red-de-franquicias): qué desvío necesita cada sede, a dónde mandar las llamadas que no se cogen, los códigos para activarlo y quitarlo y cómo revisarlo desde la central.
 - [Asistente virtual para empresas con varias sedes: un caso real](https://www.nexgent.io/blog/asistente-virtual-para-empresas-caso-real): qué hace un asistente virtual por WhatsApp y por teléfono en cada sede y qué no hace.
 - [Software para franquicias: ¿conectar la IA al tuyo o crear uno?](https://www.nexgent.io/blog/software-para-franquicias-ia-caso-real): qué necesita la IA del software de una red, cuándo conectarla al programa que ya usan las sedes y cuándo construir uno.
 - [Centralita virtual con IA para una red de franquicias: qué cambia](https://www.nexgent.io/blog/centralita-virtual-con-ia-franquicias): qué añade la IA a la centralita de siempre, cómo se conecta con un desvío en cada sede y qué pedir antes de elegir.
