@@ -1,0 +1,5 @@
+{"tipo":"historia","etiqueta":"Ejemplo ilustrativo","fondo":"design/salida/2026-12-22/hi-cita-doble/fondo.png","diapositivas":[
+{"tipo":"portada","titulo":"Sábado, 21:15. La sede ya ha cerrado.","texto":"«¿Tenéis hueco el jueves por la tarde para mi hermana y para mí?»"},
+{"tipo":"texto","kicker":"Lo que una demo no enseña","titulo":"La cita doble","texto":"Un programa que solo entiende «un servicio, una persona, un hueco» se atasca. Y la conversación espera al lunes."},
+{"tipo":"lista","titulo":"Con la agenda preparada, la IA:","items":["Entiende que son dos personas","Busca un hueco del jueves para las dos","Lo guarda como una sola visita","Envía el recordatorio para confirmar"]},
+{"tipo":"cta","titulo":"El lunes, la sede no tiene nada pendiente.","texto":"Nuevo en el blog: «Programa de citas para franquicias: lo que una demo no enseña».","boton":"Enlace en la bio"}]}
