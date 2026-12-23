@@ -48,6 +48,7 @@
 - [Ingresos recurrentes para la central de una franquicia: más allá del royalty](https://www.nexgent.io/blog/ingresos-recurrentes-central-franquicia): servicios comunes por sede que dejan un ingreso recurrente a la central y cómo ponerles precio.
 - [Llamadas perdidas en una red de franquicias: cómo medirlas y recuperarlas](https://www.nexgent.io/blog/llamadas-perdidas-red-de-franquicias)
 - [WhatsApp para franquicias: ¿un número por sede o uno central?](https://www.nexgent.io/blog/whatsapp-para-franquicias-numero-por-sede)
+- [WhatsApp marketing en franquicias: campañas sin quemar el número](https://www.nexgent.io/blog/whatsapp-marketing-franquicias): qué es marketing y qué utilidad en WhatsApp, consentimiento, límites de Meta por persona, quién envía qué entre la central y las sedes, un ejemplo para reactivar clientes y cómo medir las citas.
 - [Atención al cliente en una red de franquicias: ¿responde la central o la sede?](https://www.nexgent.io/blog/atencion-al-cliente-red-de-franquicias)
 - [Cuánto cuesta un bot de WhatsApp para empresas (y qué incluye el precio)](https://www.nexgent.io/blog/cuanto-cuesta-bot-whatsapp-empresas)
 - [Recepcionista virtual con IA en una red de franquicias: qué exigirle](https://www.nexgent.io/blog/recepcionista-virtual-ia-franquicias)
