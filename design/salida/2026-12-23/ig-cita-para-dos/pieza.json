@@ -1,0 +1,21 @@
+{
+ "tipo": "chat",
+ "titulo": "Sábado, 21:15. La sede está cerrada.",
+ "mensajes": [
+  {
+   "de": "cliente",
+   "nombre": "Lucía",
+   "hora": "21:15",
+   "texto": "¿Tenéis hueco el jueves para mi hermana y para mí?"
+  },
+  {
+   "de": "sede",
+   "nombre": "Sede",
+   "hora": "21:15",
+   "texto": "¡Hola, Lucía! El jueves a las 17:00 hay hueco para las dos. ¿Os lo reservo?"
+  }
+ ],
+ "cierre": "Dos personas, una sola visita",
+ "nota": "Conversación de ejemplo",
+ "fondo": "design/salida/2026-12-23/ig-cita-para-dos/fondo.png"
+}
