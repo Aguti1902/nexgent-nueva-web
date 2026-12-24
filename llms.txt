@@ -29,6 +29,7 @@
 
 ## Artículos
 
+- [CRM para franquicias: lo que necesita para que la IA reserve sola](https://www.nexgent.io/blog/crm-para-franquicias-caso-real): qué distingue un CRM para una red, las cuatro cosas que la IA necesita del CRM (ficha, agenda por sede, historial y reglas), qué ve la sede, el franquiciado y la central, y cinco preguntas para revisar el CRM de la red.
 - [Programa de citas para franquicias: lo que una demo no enseña](https://www.nexgent.io/blog/programa-de-citas-franquicias-caso-real): por qué el programa de citas decide si la IA sirve, el caso de la cita doble, seis reglas que el programa tiene que saber y cómo revisarlo en la red antes de decidir.
 - [Cliente misterioso en franquicias: prueba teléfono y WhatsApp](https://www.nexgent.io/blog/cliente-misterioso-franquicias): seis pruebas a distancia, guion de llamada y de WhatsApp, un cuestionario de ocho preguntas con puntuación, hoja de resultados por sede y qué hacer con el resultado.
 - [Ley de atención al cliente: qué cambia en una red de franquicias](https://www.nexgent.io/blog/ley-atencion-al-cliente-franquicias): a quién obliga la Ley 10/2025 desde el 28 de diciembre de 2026, qué dice de los locales franquiciados, qué teléfono puede tener cada sede y cómo registrar una reclamación paso a paso.
