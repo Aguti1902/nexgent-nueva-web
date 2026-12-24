@@ -1,0 +1,5 @@
+{"tipo":"historia","etiqueta":"Nuevo en el blog","fondo":"design/salida/2026-12-24/hi-crm-cuatro-cosas/fondo.png","diapositivas":[
+{"tipo":"portada","titulo":"¿Qué sabe tu IA de cada clienta?","texto":"Ahí se decide si reserva sola o deja la tarea para mañana."},
+{"tipo":"lista","kicker":"Lo que necesita del CRM","titulo":"Cuatro cosas","items":["La ficha del cliente","La agenda real de cada sede","El historial","Las reglas"]},
+{"tipo":"texto","titulo":"Si falta una, la IA contesta, pero no cierra.","texto":"Lo contamos en el blog con un caso real."},
+{"tipo":"cta","titulo":"¿Lo da el CRM de tu red?","texto":"Lo revisamos con vosotros.","boton":"Enlace en la bio"}]}
