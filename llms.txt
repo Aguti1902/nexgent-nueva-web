@@ -29,6 +29,7 @@
 
 ## Artículos
 
+- [Outsourcing de call center en una franquicia: ¿externalizar o IA?](https://www.nexgent.io/blog/outsourcing-call-center-franquicias): qué hace bien un call center externo, dónde se atasca con la agenda de cada sede, tabla de los tres modelos (cada sede, call center externo, IA conectada a la agenda con personas detrás), cómo comparar el coste sede a sede y seis preguntas antes de firmar.
 - [CRM para franquicias: lo que necesita para que la IA reserve sola](https://www.nexgent.io/blog/crm-para-franquicias-caso-real): qué distingue un CRM para una red, las cuatro cosas que la IA necesita del CRM (ficha, agenda por sede, historial y reglas), qué ve la sede, el franquiciado y la central, y cinco preguntas para revisar el CRM de la red.
 - [Programa de citas para franquicias: lo que una demo no enseña](https://www.nexgent.io/blog/programa-de-citas-franquicias-caso-real): por qué el programa de citas decide si la IA sirve, el caso de la cita doble, seis reglas que el programa tiene que saber y cómo revisarlo en la red antes de decidir.
 - [Cliente misterioso en franquicias: prueba teléfono y WhatsApp](https://www.nexgent.io/blog/cliente-misterioso-franquicias): seis pruebas a distancia, guion de llamada y de WhatsApp, un cuestionario de ocho preguntas con puntuación, hoja de resultados por sede y qué hacer con el resultado.
