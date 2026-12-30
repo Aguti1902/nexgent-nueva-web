@@ -151,8 +151,15 @@ LEGALES = load_legales()
 
 def git_date(path):
     try:
-        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", path], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-        return d or None
+        out = subprocess.run(["git", "log", "-1", "--format=%H %cs", "--", path], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        if not out:
+            return None
+        h, d = out.split()
+        # En un clon superficial, el commit frontera no es la fecha real del archivo: mejor no inventarla.
+        shallow = ROOT / ".git" / "shallow"
+        if shallow.exists() and h in shallow.read_text().split():
+            return None
+        return d
     except Exception:
         return None
 CAT = {c["slug"]: c for c in CATS}
@@ -754,20 +761,22 @@ def build():
 
     # Sitemap: conserva las URLs que no son del blog ni landings, y pone lastmod a todo
     sm = ROOT / "sitemap.xml"
-    old = re.findall(r"<loc>(.*?)</loc>", sm.read_text(encoding="utf-8")) if sm.exists() else []
+    smtxt = sm.read_text(encoding="utf-8") if sm.exists() else ""
+    old = re.findall(r"<loc>(.*?)</loc>", smtxt)
+    old_lm = dict(re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", smtxt))
     lurls = {f"{SITE}/{l['slug']}" for l in LANDINGS} | {f"{SITE}/{p['slug']}" for p in PAGINAS} | {f"{SITE}/plataforma/{g['slug']}" for g in LEGALES}
     other = [u for u in old if "/blog" not in u and u not in lurls]
     def file_for(u):
         path = u[len(SITE):].strip("/") or "index"
         return path + ".html"
-    urls = [(u, git_date(file_for(u))) for u in other]
+    urls = [(u, git_date(file_for(u)) or old_lm.get(u)) for u in other]
     urls += [(f"{SITE}/{l['slug']}", l.get("updated", l["date"])) for l in LANDINGS]
     urls += [(f"{SITE}/{p['slug']}", p.get("updated", p["date"])) for p in PAGINAS]
     urls += [(f"{SITE}/plataforma/{g['slug']}", g["updated"]) for g in LEGALES]
     urls += [(f"{SITE}/blog", max(p.get("updated", p["date"]) for p in posts) if posts else None)]
     for c in CATS:
         ds = [p.get("updated", p["date"]) for p in posts if p["category"] == c["slug"]]
-        urls.append((f"{SITE}/blog/categoria/{c['slug']}", max(ds) if ds else git_date("content/blog/categories.json")))
+        urls.append((f"{SITE}/blog/categoria/{c['slug']}", max(ds) if ds else git_date("content/blog/categories.json") or old_lm.get(f"{SITE}/blog/categoria/{c['slug']}")))
     urls += [(f"{SITE}/blog/{p['slug']}", p.get("updated", p["date"])) for p in posts]
     sm.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                   "".join(f"<url><loc>{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for u, d in urls) + "</urlset>\n", encoding="utf-8")
