@@ -1,0 +1,8 @@
+{"tipo":"carrusel","etiqueta":"Nuevo en el blog","fondo":"design/salida/2026-12-31/car-grabacion-quien-decide/fondo.png","diapositivas":[
+{"tipo":"portada","titulo":"«Esta llamada puede ser grabada.»","texto":"En una red de franquicias, ¿quién decide eso: la central o cada sede?"},
+{"tipo":"texto","kicker":"RGPD","titulo":"Grabar o transcribir una llamada es tratar datos personales.","texto":"Hay que avisar antes, para un fin concreto y durante un tiempo limitado."},
+{"tipo":"texto","kicker":"Ley 10/2025","titulo":"Las quejas por teléfono se graban si el cliente da su consentimiento expreso.","texto":"Pedir cita no entra ahí."},
+{"tipo":"lista","kicker":"Tres actores","titulo":"¿Quién responde de los datos?","items":["Cada franquiciado","La central","El proveedor del sistema"],"texto":"Hay que dejarlo por escrito."},
+{"tipo":"texto","kicker":"Audio o texto","titulo":"Un audio hay que escucharlo entero. Una transcripción se lee en segundos.","texto":"Y se puede buscar: quejas, precios, cancelaciones, sede por sede."},
+{"tipo":"lista","kicker":"Antes de grabar","titulo":"Lo que la red debe tener claro","items":["Aviso al inicio (y decir si atiende una IA)","Fines por escrito","Quién puede leer","Plazos de borrado","Qué hacer si un cliente pide su grabación"]},
+{"tipo":"cta","titulo":"Desarrollamos soluciones de IA a medida para redes de franquicia","texto":"El artículo completo, en el enlace de la bio. Información general, no asesoramiento jurídico.","boton":"Enlace en la bio"}]}
