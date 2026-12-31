@@ -60,6 +60,7 @@
 - [Cómo es un piloto de IA en una red de franquicias](https://www.nexgent.io/blog/piloto-ia-red-de-franquicias): qué prepara la red, qué se revisa cada semana y cómo estimar el impacto.
 - [El cliente que escribe a las 23:47 y nadie le contesta](https://www.nexgent.io/blog/cliente-escribe-fuera-de-horario)
 - [API oficial de WhatsApp Business: qué es y por qué importa](https://www.nexgent.io/blog/api-oficial-whatsapp-business)
+- [IA conversacional en una red de franquicias: un caso real](https://www.nexgent.io/blog/ia-conversacional-franquicias-caso-real): qué es la IA conversacional, en qué se diferencia de un bot de menús y cómo atiende por WhatsApp y teléfono sobre la agenda real de cada sede.
 - [Soluciones de IA a medida para franquicias: así se diseñó una](https://www.nexgent.io/blog/soluciones-ia-a-medida-franquicias-caso-real)
 - [Automatización de citas con IA: un caso real](https://www.nexgent.io/blog/automatizacion-de-citas-con-ia-caso-real)
 - [Caso de éxito: Nexi en una red de centros de uñas](https://www.nexgent.io/blog/caso-hello-nails-ia-red-de-franquicias)
