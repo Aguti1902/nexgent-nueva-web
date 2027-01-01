@@ -1,5 +1,13 @@
 [
  {
+  "slug": "no-show-citas-red-de-franquicias",
+  "title": "No-show: cómo reducir las ausencias a citas en una franquicia",
+  "description": "Guía para la central: qué es el no-show, cómo medirlo igual en todas las sedes y qué reglas de aviso, cambio de cita y lista de espera evitan huecos vacíos.",
+  "category": "guias",
+  "date": "2027-01-01",
+  "minutes": 6
+ },
+ {
   "slug": "ia-conversacional-franquicias-caso-real",
   "title": "IA conversacional en una red de franquicias: un caso real",
   "description": "Qué es la IA conversacional, en qué se diferencia de un bot de menús y cómo atiende por WhatsApp y por teléfono en una red de franquicias, desde un caso real.",
